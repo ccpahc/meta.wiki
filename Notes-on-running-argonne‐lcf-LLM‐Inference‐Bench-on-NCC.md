@@ -1,6 +1,13 @@
+## vLLM H200
+
+- Needs `module load cuda/12.4` (Fixes: `ImportError: /REDACTED/micromamba/envs/argonne_vLLM_H200/lib/python3.10/site-packages/torch/lib/../../nvidia/cusparse/lib/libcusparse.so.12: undefined symbol: __nvJitLinkComplete_12_4, version libnvJitLink.so.12`)
+- Issues with breaking vLLM changes (`ImportError: cannot import name 'PromptInputs' from 'vllm.inputs'`)
+
+## vLLM A100
+
 These notes relate to the A100 scripts for the vLLM backend here: https://github.com/argonne-lcf/LLM-Inference-Bench/tree/main/vLLM/A100
 
-## Issues
+### Issues
 
 - Job submission scripts need converting from PBS
 - Job submission scripts have some irrelevant user paths
@@ -9,9 +16,9 @@ These notes relate to the A100 scripts for the vLLM backend here: https://github
 - There is an open PR against argonne-lcf/LLM-Inference-Bench main (https://github.com/argonne-lcf/LLM-Inference-Bench/pull/3)
 - I like to use `uv` (in `pip` compatibility mode: `uv pip install []`) and `micromamba` but there appears to be an open issue around making sure `mamba` sees packages installed using `uv` (https://github.com/mamba-org/mamba/issues/4013) - maybe stick to vanilla conda and pip
 
-## Snippets
+### Snippets
 
-### Job submission script known to work
+#### Job submission script known to work
 
 ```bash
 #!/bin/bash                                                                                         
