@@ -30,7 +30,7 @@ micromamba activate argonne_vLLM_A100
 
 export TMPDIR="/tmp"
 export RAY_TMPDIR='/tmp'
-                                                                                                                                                                                                                 export HF_TOKEN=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                                                                                                                                                            
+                                                                                                                                                                                                                 export HF_TOKEN=
 model_name="meta-llama/Meta-Llama-3-8B"
 
 for tensor_parallel in 1; do
