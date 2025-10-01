@@ -14,7 +14,7 @@ These notes relate to the A100 scripts for the vLLM backend here: https://github
 ### Job submission script known to work
 
 ```bash
-#!/bin/bash                                                                                                                                                                                                      
+#!/bin/bash                                                                                         
 #SBATCH -N 1
 #SBATCH -c 1
 #SBATCH --mem=16G
@@ -25,7 +25,8 @@ These notes relate to the A100 scripts for the vLLM backend here: https://github
 #SBATCH --qos="debug"
 #SBATCH -t 00-00:30:00
 source /etc/profile
-                                                                                                                                                                                                                 eval "$(micromamba shell hook --shell bash)"
+
+eval "$(micromamba shell hook --shell bash)"
 micromamba activate argonne_vLLM_A100
 
 export TMPDIR="/tmp"
