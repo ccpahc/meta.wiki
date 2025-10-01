@@ -2,6 +2,7 @@
 
 - Needs `module load cuda/12.4` (Fixes: `ImportError: /REDACTED/micromamba/envs/argonne_vLLM_H200/lib/python3.10/site-packages/torch/lib/../../nvidia/cusparse/lib/libcusparse.so.12: undefined symbol: __nvJitLinkComplete_12_4, version libnvJitLink.so.12`)
 - Issues with breaking vLLM changes (`ImportError: cannot import name 'PromptInputs' from 'vllm.inputs'`)
+- Trying to fix this and downgrading vLLM to 0.9.0 causes another issue (https://github.com/vllm-project/vllm-ascend/issues/2046#issuecomment-3123639101)
 
 ## vLLM A100
 
