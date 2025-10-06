@@ -11,6 +11,7 @@ uv pip install fiftyone
 uv pip install torch torchvision
 uv pip install tensorflow tensorflow-datasets
 uv pip install transformers huggingface_hub
+uv pip install pdf2image
 fiftyone plugins download https://github.com/voxel51/fiftyone-plugins --plugin-names @voxel51/utils @voxel51/io @voxel51/brain @voxel51/zoo @voxel51/annotation @voxel51/evaluation @voxel51/indexes @voxel51/delegated @voxel51/plugins
 fiftyone plugins download https://github.com/brimoor/pdf-loader
 fiftyone plugins download https://github.com/voxel51/fiftyone-huggingface-plugins
