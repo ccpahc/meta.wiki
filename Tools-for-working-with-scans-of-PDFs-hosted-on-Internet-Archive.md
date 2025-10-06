@@ -1,3 +1,6 @@
+University of Luxembourg  
+Tuesday 14 October (morning, by invitation)
+
 ## Prerequisites
 
 1. Please follow [these instructions for installing `fiftyone`](https://github.com/ccpahc/meta/wiki/Notes-on-installing-fiftyone-for-AHC-users) in advance of the workshop if possible.
