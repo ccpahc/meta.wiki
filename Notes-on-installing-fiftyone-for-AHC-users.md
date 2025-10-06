@@ -18,3 +18,9 @@ fiftyone plugins download https://github.com/voxel51/fiftyone-huggingface-plugin
 fiftyone plugins download https://github.com/jacobmarks/keyword-search-plugin
 apt install poppler-utils
 ```
+
+### Running
+
+```
+fiftyone app launch
+```
