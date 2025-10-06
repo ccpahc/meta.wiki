@@ -4,6 +4,8 @@
 
 ## Linux (Ubuntu 24.04.2 LTS under WSL2 on Windows 11)
 
+### Installing
+
 ```bash
 uv venv fiftyone --python 3.12 --seed
 source fiftyone/bin/activate
@@ -24,3 +26,11 @@ apt install poppler-utils
 ```
 fiftyone app launch
 ```
+
+### Dependency on `mongodb`
+
+`fiftyone` depends on a working installation of mongoDB. It will first try to use a built-in distribution of mongoDB that comes with the Python package. But this can go wrong, so it may be necessary to:
+
+- [Install mongoDB v6.0 or later](https://www.mongodb.com/docs/manual/administration/install-community/?operating-system=linux&linux-distribution=red-hat&linux-package=default&search-linux=with-search-linux)
+- Ensure it's running (e.g. `mongod`)
+- [Tell `fiftyone` about it](FIFTYONE_DATABASE_URI)
