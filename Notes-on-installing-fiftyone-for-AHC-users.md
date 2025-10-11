@@ -2,6 +2,10 @@
 
 `uv` is a fast Python packaging tool
 
+## Docker (advanced)
+
+If you already have Docker (or Podman) running well on your system, you will probably get a working `fiftyone` environment quicker if you [use the official Docker image linked and described here](https://hub.docker.com/r/voxel51/fiftyone).
+
 ## Linux (Ubuntu 24.04.2 LTS under WSL2 on Windows 11)
 
 ### Installing
