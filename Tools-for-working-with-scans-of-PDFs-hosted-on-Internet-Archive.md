@@ -59,3 +59,8 @@ You will need a laptop with an internet connection and a modern Python. I recomm
   * If you want to do this yourself, you have to download and build [IMMARKUS from source](https://github.com/rsimon/immarkus) and host your manifest file on the same web server that IMMARKUS is running on. 
     * There are also browser extensions that promise to disable the security checks, but your mileage may vary - and this weakens your browser's security!
 * [BONUS] Automatically annotating documents with `lodla`
+
+
+### Interesting items
+
+* https://archive.org/details/manualsbase-id-217616
