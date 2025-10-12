@@ -21,11 +21,10 @@ uv pip install tensorflow tensorflow-datasets
 uv pip install umap-learn
 uv pip install pdf2image
 uv pip install pyvips
+uv pip install "accelerate>=0.26.0"
 uv pip install "transformers<=4.49.0" huggingface_hub
-fiftyone plugins download https://github.com/voxel51/fiftyone-plugins --plugin-names @voxel51/utils @voxel51/io @voxel51/brain @voxel51/zoo @voxel51/annotation @voxel51/evaluation @voxel51/indexes @voxel51/delegated @voxel51/plugins
-
+fiftyone plugins download https://github.com/voxel51/fiftyone-plugins --plugin-names @voxel51/utils @voxel51/io @voxel51/brain @voxel51/zoo @voxel51/indexes @voxel51/delegated @voxel51/plugins
 fiftyone plugins download https://github.com/brimoor/pdf-loader
-fiftyone plugins download https://github.com/voxel51/fiftyone-huggingface-plugins --plugin-names @voxel51/transfomers
 fiftyone plugins download https://github.com/jacobmarks/keyword-search-plugin
 fiftyone plugins download https://github.com/ehofesmann/edit_label_attributes
 apt install poppler-utils # this may be different for you depending on your distro; what is needed is a package providing `pdftoppm` and `pdftocairo`
