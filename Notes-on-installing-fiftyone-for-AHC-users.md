@@ -18,11 +18,12 @@ source fiftyone/bin/activate
 uv pip install fiftyone # equivalent to pip install
 uv pip install torch torchvision
 uv pip install tensorflow tensorflow-datasets
-uv pip install transformers huggingface_hub
 uv pip install umap-learn
 uv pip install pdf2image
 uv pip install pyvips
+uv pip install "transformers<=4.49.0" huggingface_hub
 fiftyone plugins download https://github.com/voxel51/fiftyone-plugins --plugin-names @voxel51/utils @voxel51/io @voxel51/brain @voxel51/zoo @voxel51/annotation @voxel51/evaluation @voxel51/indexes @voxel51/delegated @voxel51/plugins
+
 fiftyone plugins download https://github.com/brimoor/pdf-loader
 fiftyone plugins download https://github.com/voxel51/fiftyone-huggingface-plugins --plugin-names @voxel51/transfomers
 fiftyone plugins download https://github.com/jacobmarks/keyword-search-plugin
