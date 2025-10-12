@@ -39,9 +39,17 @@ You will need a laptop with an internet connection and a modern Python. I recomm
   * IIIF (International Image Interoperability Framework) is a collection of APIs that enables the reuse of images around the web. The APIs promise the delivery of data and metadata in consistent ways, so that users can write applications that use image data - often residing on remote servers.
   * Let's quickly look at the nice [introductory explanation from Harvard](https://iiif.harvard.edu/about-iiif/) a big user of and contributor to the IIIF project.
   * An important concept in the Presentation API is the "manifest", a JSON file containing links to images and the structure they should be presented in.
-  * Interestingly, Internet Archive [officially supports IIIF as of 2023] (after a long period of experimental service, starting in 2015)
+  * Interestingly, Internet Archive [officially supports IIIF as of 2023](https://blog.archive.org/2023/09/18/making-iiif-official-at-the-internet-archive/) (after a long period of experimental service, starting in 2015)
   * This means that there is a IIIF manifest for items available at the following URI: `https://iiif.archive.org/iiif/<identifier>/manifest.json` (e.g. https://iiif.archive.org/iiif/cdv-475/manifest.json).
   * To make it a bit easier for users, Internet Archive provides a "helper" page at `https://iiif.archive.org/iiif/helper/<identifier>/` (e.g. https://iiif.archive.org/iiif/helper/cdv-475/).
+  * Experiment with the different viewers linked: there's a plethora of IIIF viewers, though not all support all the content that is possible under the standard. There's also another IIIF viewer called [Theseus Viewer](https://theseusviewer.org/) that's pretty polished and also contains helpful links to view the current manifest in many other viewers. 
 * Collaborative annotation of documents using `liiive`
-* Automatically extracting figures to IIIF using `lodla`
+  * One of the enabling principles of IIIF-compliant servers is that they can become the target of other hosted web services.
+  * Another important features of IIIF manifests is that they can hold (or reference) annotations, which are tied to the underlying images via the concepts of the presentation API. These annotations are typically fragments of the image (expressed as "bounding boxes") or text (e.g. OCR text, "alt" text, captions, provenance etc.) but can in theory be anything supported by some HTML standards.
+  * The developer Rainer Simon has produced a hosted service called [liiive.now](https://liiive.now/), which we can think of as a kind of "Google Docs" for IIIF annotations.
+  * One could imagine using this in e.g. a teaching or workshop context to collaboratively annotate and discuss a primary source (such as this one: https://iiif.archive.org/iiif/helper/manualzilla-id-7049433/)
+  * Most importantly, the annotations that are created during such a session can be downloaded and reused in the context of another project, e.g. using a standard-compliant viewer.
+  * In practice, this can be sometimes challenging due to client-side (browser) and server-side security issues. If you are familiar with CORS (cross-origin resource sharing) and/or CSP (Content Security Policy), these need to be considered when working with hosted IIIF servers. I find that it is helpful to have access to a server that is publicly available on the web, when we need to play around with these services.
+  * Once we are done, download the IIIF manifest containing our annotations on the service manual.
 * Working with `IMMARKUS`
+* [BONUS] Automatically annotating documents with `lodla`
