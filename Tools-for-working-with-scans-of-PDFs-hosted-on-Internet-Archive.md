@@ -23,12 +23,12 @@ You will need a laptop with an internet connection and a modern Python. I recomm
   * Each item has different surrogate formats associated with it: https://archive.org/download/manualzilla-id-6995452
   * In the end, we want to download the `.pdf` version and we want to do that for lots. So we'd like to get a large list of identifiers. 
   * We can use the Advanced Search Page for this; go to "Advanced Search return JSON, XML, and more..." (e.g. https://archive.org/advancedsearch.php?q=subject%3A%22manuals%22%20%22compact%20disc%22)
-  * Select the CSV output format and ensure that only `identifier` is chosen in the output fields. This gives a list of responsive items.
+  * Select the CSV output format and ensure that only `identifier` is chosen in the output fields. This gives a list of identifiers containing responsive items.
 * Downloading local copies using `ia`
   * After [installing the Python and Command-Line Interface to Archive.org](https://github.com/jjjake/internetarchive?tab=readme-ov-file#installation), you should now have a new command-line tool `ia`.
   * A newline separated list of Internet Archive indentifiers is called an itemlist.
   * To download the PDFs associated with a single identifier, use `ia download <identifier> --glob="*.pdf"`
-  * To download the PDFs associated from itemlist in a single file use `ia download --itemlist=itemlist.txt --glob="*.pdf"`
+  * To download the PDFs associated with many items whose identifiers are in an itemlist at `itemlist.txt.`: `ia download --itemlist=itemlist.txt --glob="*.pdf"`
   * You can also search items directly using the command-line using the same syntax that is supported in the website (e.g. `ia search 'collection:manuals_philips AND mediatype:texts AND date:[2000 TO 2010]' --itemlist > itemlist.txt`)
     * It used to be possible to use the `ia` CLI to do full-text search. This is [not fully documented](https://github.com/jjjake/internetarchive/issues/593#issuecomment-1527981189) and - as of October 2024 - does not appear to be working any more. I've used it in the past.
   * To see the metadata associated with any item use `ia metadata <identifier>` (this can be usefully used with `jq`), or in a slightly different way `ia metadata --formats <identifier>`
@@ -36,6 +36,12 @@ You will need a laptop with an internet connection and a modern Python. I recomm
 * Introduction to `fiftyone`
 * Using `fiftyone` to explore collections of PDFs 
 * Introduction to Internet Archive IIIF endpoints
+  * IIIF (International Image Interoperability Framework) is a collection of APIs that enables the reuse of images around the web. The APIs promise the delivery of data and metadata in consistent ways, so that users can write applications that use image data - often residing on remote servers.
+  * Let's quickly look at the nice [introductory explanation from Harvard](https://iiif.harvard.edu/about-iiif/) a big user of and contributor to the IIIF project.
+  * An important concept in the Presentation API is the "manifest", a JSON file containing links to images and the structure they should be presented in.
+  * Interestingly, Internet Archive [officially supports IIIF as of 2023] (after a long period of experimental service, starting in 2015)
+  * This means that there is a IIIF manifest for items available at the following URI: `https://iiif.archive.org/iiif/<identifier>/manifest.json` (e.g. https://iiif.archive.org/iiif/cdv-475/manifest.json).
+  * To make it a bit easier for users, Internet Archive provides a "helper" page at `https://iiif.archive.org/iiif/helper/<identifier>/` (e.g. https://iiif.archive.org/iiif/helper/cdv-475/).
 * Collaborative annotation of documents using `liiive`
 * Automatically extracting figures to IIIF using `lodla`
 * Working with `IMMARKUS`
