@@ -1,6 +1,8 @@
 `fiftyone` requires Python <= 3.12
 
-`uv` is a fast Python packaging tool
+`uv` is a fast Python packaging tool. You can read [how to install it on the official website](https://docs.astral.sh/uv/getting-started/installation/).
+
+You don't have to use `uv`; if you are happy creating virtual environments using e.g. `conda`/`mamba` etc. or pure Python, you can use the equivalent commands.
 
 ## Docker (advanced)
 
@@ -11,19 +13,21 @@ If you already have Docker (or Podman) running well on your system, you will pro
 ### Installing
 
 ```bash
-uv venv fiftyone --python 3.12 --seed
+uv venv fiftyone --python 3.12 --seed # creates a new virtual environment with python 3.12 and pip
 source fiftyone/bin/activate
-uv pip install fiftyone
+uv pip install fiftyone # equivalent to pip install
 uv pip install torch torchvision
 uv pip install tensorflow tensorflow-datasets
 uv pip install transformers huggingface_hub
-uv pip install umap_learn
+uv pip install umap-learn
 uv pip install pdf2image
+uv pip install pyvips
 fiftyone plugins download https://github.com/voxel51/fiftyone-plugins --plugin-names @voxel51/utils @voxel51/io @voxel51/brain @voxel51/zoo @voxel51/annotation @voxel51/evaluation @voxel51/indexes @voxel51/delegated @voxel51/plugins
 fiftyone plugins download https://github.com/brimoor/pdf-loader
-fiftyone plugins download https://github.com/voxel51/fiftyone-huggingface-plugins
+fiftyone plugins download https://github.com/voxel51/fiftyone-huggingface-plugins --plugin-names @voxel51/transfomers
 fiftyone plugins download https://github.com/jacobmarks/keyword-search-plugin
-apt install poppler-utils
+fiftyone plugins download https://github.com/ehofesmann/edit_label_attributes
+apt install poppler-utils # this may be different for you depending on your distro; what is needed is a package providing `pdftoppm` and `pdftocairo`
 ```
 
 ### Running
