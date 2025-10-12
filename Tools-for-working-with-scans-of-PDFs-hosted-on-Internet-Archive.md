@@ -3,9 +3,12 @@ Tuesday 14 October (morning, by invitation)
 
 ## Prerequisites
 
-1. Please follow [these instructions for installing `fiftyone`](https://github.com/ccpahc/meta/wiki/Notes-on-installing-fiftyone-for-AHC-users) in advance of the workshop if possible.
-2. To use IMMARKUS, you need either Chrome, Chromium or Edge for Windows installed. (This is because it uses features only available in these browsers to read and write files to your computer).
+You will need a laptop with an internet connection and a modern Python. I recommend the use of [uv](https://docs.astral.sh/uv/) but it is not required.
+
+1. To use IMMARKUS, you need either Chrome, Chromium or Edge for Windows installed. (This is because it uses features only available in these browsers to read and write files to your computer).
+2. Please install the [Python and Command-Line Interface to Archive.org](https://github.com/jjjake/internetarchive?tab=readme-ov-file#installation).
 3. It would be useful if you can identify in advance a small set of documents on [Internet Archive](https://archive.org/details/texts) that you are interested in, and share a common theme/topic.
+4. Please follow [these instructions for installing `fiftyone`](https://github.com/ccpahc/meta/wiki/Notes-on-installing-fiftyone-for-AHC-users) in advance of the workshop if possible.
 
 ## Topic overview (t.b.c.)
 
@@ -19,8 +22,17 @@ Tuesday 14 October (morning, by invitation)
   * The item "identifier" is unique for each item in Internet Archive. For example, `manualzilla-id-6995452` is an identifier. It can be accessed here: https://archive.org/details/manualzilla-id-6995452
   * Each item has different surrogate formats associated with it: https://archive.org/download/manualzilla-id-6995452
   * In the end, we want to download the `.pdf` version and we want to do that for lots. So we'd like to get a large list of identifiers. 
-  * We can use the Advanced Search Page for this; go to "Advanced Search return JSON, XML, and more..." (e.g. https://archive.org/advancedsearch.php?q=subject%3A%22manuals%22%20%22compact%20disc%22) 
+  * We can use the Advanced Search Page for this; go to "Advanced Search return JSON, XML, and more..." (e.g. https://archive.org/advancedsearch.php?q=subject%3A%22manuals%22%20%22compact%20disc%22)
+  * Select the CSV output format and ensure that only `identifier` is chosen in the output fields. This gives a list of responsive items.
 * Downloading local copies using `ia`
+  * After [installing the Python and Command-Line Interface to Archive.org](https://github.com/jjjake/internetarchive?tab=readme-ov-file#installation), you should now have a new command-line tool `ia`.
+  * A newline separated list of Internet Archive indentifiers is called an itemlist.
+  * To download the PDFs associated with a single identifier, use `ia download <identifier> --glob="*.pdf"`
+  * To download the PDFs associated from itemlist in a single file use `ia download --itemlist=itemlist.txt --glob="*.pdf"`
+  * You can also search items directly using the command-line using the same syntax that is supported in the website (e.g. `ia search 'collection:manuals_philips AND mediatype:texts AND date:[2000 TO 2010]' --itemlist > itemlist.txt`)
+    * It used to be possible to use the `ia` CLI to do full-text search. This is [not fully documented](https://github.com/jjjake/internetarchive/issues/593#issuecomment-1527981189) and - as of October 2024 - does not appear to be working any more. I've used it in the past.
+  * To see the metadata associated with any item use `ia metadata <identifier>` (this can be usefully used with `jq`), or in a slightly different way `ia metadata --formats <identifier>`
+  * Other tips: `--no-directories` to flatten output, `--checksum` to skip already downloaded files, `--dry-run` to not download (useful for testing before downloading loads of files)
 * Introduction to `fiftyone`
 * Using `fiftyone` to explore collections of PDFs 
 * Introduction to Internet Archive IIIF endpoints
