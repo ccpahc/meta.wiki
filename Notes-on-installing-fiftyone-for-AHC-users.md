@@ -33,14 +33,14 @@ apt install poppler-utils # this may be different for you depending on your dist
 
 #### Optional (moondream2 VLM)
 
-```
-uv pip install pyvips[binary]
+```bash
+uv pip install "pyvips[binary]"
 fiftyone plugins download https://github.com/harpreetsahota204/moondream2-plugin
 ```
 
 It may also be necessary to do:
 
-```
+```bash
 apt install imagemagick libvips # dependency for moondream2-plugin
 ```
 
