@@ -21,15 +21,27 @@ uv pip install tensorflow tensorflow-datasets
 uv pip install ultralytics
 uv pip install umap-learn
 uv pip install pdf2image
-uv pip install pyvips
 uv pip install "accelerate>=0.26.0"
 uv pip install "transformers<=4.49.0" huggingface_hub
 fiftyone plugins download https://github.com/voxel51/fiftyone-plugins --plugin-names @voxel51/utils @voxel51/io @voxel51/brain @voxel51/zoo @voxel51/indexes @voxel51/delegated @voxel51/plugins
-fiftyone plugins download https://github.com/eamonnbell-dur/pdf-loader
-fiftyone plugins download https://github.com/harpreetsahota204/moondream2-plugin
+fiftyone plugins download https://github.com/eamonnbell-dur/pdf-loader # patched to allow for loading folders of PDFs
 fiftyone plugins download https://github.com/jacobmarks/keyword-search-plugin
 fiftyone plugins download https://github.com/ehofesmann/edit_label_attributes
+fiftyone plugins download https://github.com/eamonnbell-dur/fiftyone-huggingface-plugins # patched to allow arbitrary models from Hugging Face
 apt install poppler-utils # this may be different for you depending on your distro; what is needed is a package providing `pdftoppm` and `pdftocairo`
+```
+
+#### Optional (moondream2 VLM)
+
+```
+uv pip install pyvips[binary]
+fiftyone plugins download https://github.com/harpreetsahota204/moondream2-plugin
+```
+
+It may also be necessary to do:
+
+```
+apt install imagemagick libvips # dependency for moondream2-plugin
 ```
 
 ### Running
