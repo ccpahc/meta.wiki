@@ -10,6 +10,13 @@ You will need a laptop with an internet connection and a modern Python. I recomm
 3. It would be useful if you can identify in advance a small set of documents on [Internet Archive](https://archive.org/details/texts) that you are interested in, and share a common theme/topic.
 4. Please follow [these instructions for installing `fiftyone`](https://github.com/ccpahc/meta/wiki/Notes-on-installing-fiftyone-for-AHC-users) in advance of the workshop if possible.
 
+
+The rest of this document is for the day itself
+
+---
+
+
+
 ## Topic overview (t.b.c.)
 
 * Finding responsive Internet Archive material
