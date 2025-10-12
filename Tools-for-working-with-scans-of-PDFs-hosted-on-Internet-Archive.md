@@ -52,4 +52,10 @@ You will need a laptop with an internet connection and a modern Python. I recomm
   * In practice, this can be sometimes challenging due to client-side (browser) and server-side security issues. If you are familiar with CORS (cross-origin resource sharing) and/or CSP (Content Security Policy), these need to be considered when working with hosted IIIF servers. I find that it is helpful to have access to a server that is publicly available on the web, when we need to play around with these services.
   * Once we are done, download the IIIF manifest containing our annotations on the service manual.
 * Working with `IMMARKUS`
+  * `IMMARKUS` is another Rainer Simon joint: another IIIF-compliant tool. Unlike `liiive.now`, it supports only single user operation (though it is used in a more complex way as a component of a large project). 
+  * It supports more complex annotation types as well as custom ontologies that can be used to further structure annotations on IIIF resources.
+  * Support for pre-existing annotations is experimental, so we are going to use the dev instance of IMMARKUS, [which is available here](https://immarkus.rainersimon.io).
+  * To quickly get around the web application security constraints, I will host the manifest file at https://bell.arturolab.com/lux_manifest.json. Once I've done that, you can open it and start working in IMMARKUS.
+  * If you want to do this yourself, you have to download and build [IMMARKUS from source](https://github.com/rsimon/immarkus) and host your manifest file on the same web server that IMMARKUS is running on. 
+    * There are also browser extensions that promise to disable the security checks, but your mileage may vary - and this weakens your browser's security!
 * [BONUS] Automatically annotating documents with `lodla`
