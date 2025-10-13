@@ -36,7 +36,7 @@ fiftyone plugins download https://github.com/eamonnbell-dur/fiftyone-huggingface
 apt install poppler-utils # this may be different for you depending on your distro; what is needed is a package providing `pdftoppm` and `pdftocairo`
 ```
 
-#### For Mac (Debian, Ubuntu)
+#### For macOS
 
 ```
 brew install poppler # this may be different for you depending on your distro; what is needed is a package providing `pdftoppm` and `pdftocairo`
