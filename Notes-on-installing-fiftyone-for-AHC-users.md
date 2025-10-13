@@ -67,7 +67,7 @@ fiftyone delegated launch
 ```
 
 
-In a second terminal window, run:
+In a second terminal window, activate the virtual environment that you installed earlier. Now run:
 
 ```
 export FIFTYONE_ALLOW_LEGACY_ORCHESTRATORS=true
