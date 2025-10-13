@@ -42,7 +42,15 @@ apt install poppler-utils # this may be different for you depending on your dist
 brew install poppler # this may be different for you depending on your distro; what is needed is a package providing `pdftoppm` and `pdftocairo`
 ```
 
-#### Optional (moondream2 VLM)
+### Dependency on `mongodb`
+
+`fiftyone` depends on a working installation of mongoDB. It will first try to use a built-in distribution of mongoDB that comes with the Python package. But this can go wrong, so it may be necessary to:
+
+- [Install mongoDB v6.0 or later](https://www.mongodb.com/docs/manual/administration/install-community/?operating-system=linux&linux-distribution=red-hat&linux-package=default&search-linux=with-search-linux)
+- Ensure it's running (e.g. `mongod`)
+- [Tell `fiftyone` about it](https://docs.voxel51.com/user_guide/config.html#configuring-a-mongodb-connection)
+
+#### Optional extra steps (moondream2 VLM)
 
 ```bash
 uv pip install "pyvips[binary]"
@@ -54,7 +62,6 @@ It may also be necessary to do:
 ```bash
 apt install imagemagick libvips # dependency for moondream2-plugin
 ```
-
 or the macOS equivalent.
 
 ### Running
@@ -74,10 +81,4 @@ export FIFTYONE_ALLOW_LEGACY_ORCHESTRATORS=true
 fiftyone app launch
 ```
 
-### Dependency on `mongodb`
 
-`fiftyone` depends on a working installation of mongoDB. It will first try to use a built-in distribution of mongoDB that comes with the Python package. But this can go wrong, so it may be necessary to:
-
-- [Install mongoDB v6.0 or later](https://www.mongodb.com/docs/manual/administration/install-community/?operating-system=linux&linux-distribution=red-hat&linux-package=default&search-linux=with-search-linux)
-- Ensure it's running (e.g. `mongod`)
-- [Tell `fiftyone` about it](FIFTYONE_DATABASE_URI)
