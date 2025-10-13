@@ -65,6 +65,7 @@ The rest of this document is for the day itself.
     * Architecture: "RTDetrV2ForObjectDetection"
     * Model Name: "Other"
     * Custom Model Name: "ds4sd/docling-layout-heron"
+      * Model provenance note: `ds4sd/docling-layout-heron` is developed by IBM Research (initially in Zurich). It's an open weights document layout analysis model based on modern object detection models, [trained on a diverse set of publications, according to the technical report](https://arxiv.org/pdf/2509.11720v1).
     * Label field: [your choice, just make it easy to remember]
     * Batch size: [leave empty]
     * Delegate execution?: yes
@@ -120,3 +121,4 @@ The rest of this document is for the day itself.
 ### Interesting items
 
 * https://archive.org/details/manualsbase-id-217616
+* https://archive.org/details/family-computing-06
