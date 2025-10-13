@@ -55,6 +55,8 @@ It may also be necessary to do:
 apt install imagemagick libvips # dependency for moondream2-plugin
 ```
 
+or the macOS equivalent.
+
 ### Running
 
 In one terminal window, run:
