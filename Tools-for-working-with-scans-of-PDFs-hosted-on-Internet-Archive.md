@@ -65,7 +65,7 @@ The rest of this document is for the day itself.
     * Architecture: "RTDetrV2ForObjectDetection"
     * Model Name: "Other"
     * Custom Model Name: "ds4sd/docling-layout-heron"
-    * Label field: [your choice, just make it easy to remember and don't use hyphens (I think)]
+    * Label field: [your choice, just make it easy to remember]
     * Batch size: [leave empty]
     * Delegate execution?: yes
   * Click schedule and let it run. You can check up on the status of your task by either (a) looking at the terminal window that you ran `fiftyone delegated launch` in, or (b) using the "Manage delegated operations" command from the palette.
@@ -77,7 +77,7 @@ The rest of this document is for the day itself.
 <img width="146" height="88" alt="image" src="https://github.com/user-attachments/assets/6594a9d5-0aff-4c74-87b3-ab3033539955" />.
   * Now we get a view on the corpus where the detected figures become the unit of analysis. We can then do further operations on these.
   * For instance, let's have a look at clustering the patches together by their visual similarity. To do this, choose the "Compute visualization" operation and try the following settings:
-    * Brain key: [a unique identifier for the model run, used to manage and clean up results]
+    * Brain key: [a unique identifier for the model run, used to manage and clean up results - picky! don't use hyphens]
     * Patches field: [the name of the labels attribute/field that contains the definition of the patches]
     * Embeddings: [the name of the attribute where you would like to store the embeddings used in the visualisation]
     * Model: "resnet50-imagenet-torch" (quick-ish on CPU, 10 small image patches per sec)
