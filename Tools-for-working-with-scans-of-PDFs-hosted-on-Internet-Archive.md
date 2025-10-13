@@ -65,8 +65,25 @@ The rest of this document is for the day itself
   * When this is done, you'll see the bounding boxes ("bboxes") for all the detections produced by the model, which supports many classes of object (see `classes_map` in [the model card documentation](https://huggingface.co/ds4sd/docling-layout-heron#inference-code-example) to learn more). 
   * You can look closely at a sample, and you'll see the predicted object class and the "confidence" for the prediction (which ranges between 0 and 1). In the default mode, the operator returns all detections even if low confidence.
   * So, let's set up some filters in the bar on the left-hand side of the screen. I just used the attribute "heron" to store the layout predictions (remember you were asked for this). If you've run multiple models, you can see the predictions of these models if you like.
-<img width="275" height="623" alt="image" src="https://github.com/user-attachments/assets/030e8cee-0d73-4f5e-8ea6-32dfab2d56cb" />
-
+  * Here's the filters I've used <img width="275" height="623" alt="image" src="https://github.com/user-attachments/assets/030e8cee-0d73-4f5e-8ea6-32dfab2d56cb" />
+  * Once we've filtered down to the detections we really care about, we can do something that makes `fiftyone` very powerful and use the "patch" view. Click on the "Patches" button, and then click the attributes corresponding to the detection run that you care about:
+<img width="146" height="88" alt="image" src="https://github.com/user-attachments/assets/6594a9d5-0aff-4c74-87b3-ab3033539955" />.
+ * Now we get a view on the corpus where the detected figures become the unit of analysis. We can then do further operations on these.
+ * For instance, let's have a look at clustering the patches together by their visual similarity. To do this, choose the "Compute visualization" operation and try the following settings:
+   * Brain key: [a unique identifier for the model run, used to manage and clean up results]
+   * Patches field: [the name of the labels attribute/field that contains the definition of the patches]
+   * Embeddings: [the name of the attribute where you would like to store the embeddings used in the visualisation]
+   * Model: "resnet50-imagenet-torch" (quick-ish on CPU, 10 small image patches per sec)
+   * Batch size: [leave blank]
+   * Num workers: [leave blank]
+   * Skip failures: yes
+   * Method: "UMAP"
+   * Number of dimensions: 2
+   * Random seed: [leave blank]
+   * Create index: [leave blank]
+ * To look at the visualisation, refresh the page. Click the plus sign ("+") to add a new tab, of type "Embeddings" and select the brain key that you set in the step above.
+ * You can set things up so that the two panels are side-by-side, and lasso select in the embedding space to select patches on the left-hand side.
+ * You can also use this tool just to look at whole images (i.e. full samples, not just patches) if you leave the "Patches field" setting blank in the earlier step. But we're not art historians! We care about scanned PDFs.
 * Introduction to Internet Archive IIIF endpoints
   * IIIF (International Image Interoperability Framework) is a collection of APIs that enables the reuse of images around the web. The APIs promise the delivery of data and metadata in consistent ways, so that users can write applications that use image data - often residing on remote servers.
   * Let's quickly look at the nice [introductory explanation from Harvard](https://iiif.harvard.edu/about-iiif/) a big user of and contributor to the IIIF project.
