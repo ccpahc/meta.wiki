@@ -41,7 +41,32 @@ The rest of this document is for the day itself
   * To see the metadata associated with any item use `ia metadata <identifier>` (this can be usefully used with `jq`), or in a slightly different way `ia metadata --formats <identifier>`
   * Other tips: `--no-directories` to flatten output, `--checksum` to skip already downloaded files, `--dry-run` to not download (useful for testing before downloading loads of files)
 * Introduction to `fiftyone`
-* Using `fiftyone` to explore collections of PDFs 
+  * Once you have installed `fiftyone`, follow [the steps to run the software here](https://github.com/ccpahc/meta/wiki/Notes-on-installing-fiftyone-for-AHC-users#running).
+  * Unfortunately, `fiftyone app` has a bad habit of falling over. Fortunately, the database that it uses will persist between relaunches. Keep an eye on the terminal window that you used to run `fiftyone app` in; if the web GUI is unresponsive - it's probably that. 
+* Using `fiftyone` to explore collections of PDFs
+  * The main way to do things in `fiftyone` is via the command palette (Ctrl + \`)
+  * A fresh `fiftyone` install has no datasets. You need to first create a dataset. Set it to persistent.
+  * Now, we need to add images to the dataset. `fiftyone` calls each such observation in the dataset a "sample".
+  * We can add a folder of images to an existing empty dataset with Ctrl + \`, then "Import Samples".
+  * But if we want to work with some PDFs that we've downloaded (e.g. using `ia`) we'll instead use the command "PDF Loader".
+  * Pick the location of your PDF files and where you want the page images to end up (this plugin is just a thin wrapper around some standard tools for converting PDFs to images). Stick with 200 dpi. Make sure you check the "Delegate execution?" box and "Schedule" the operation.
+  * Refresh the page to see the newly added samples.
+  * We depart from the assumption that your dataset contains pages of printed documents containing some pictures or figures (diagrams) of some kind. 
+  * To run a machine learning model to detect "pictures" within your corpus, choose the "Apply Transformers Model" operation.
+  * Select the following options:
+    * Task: "Object Detection"
+    * Architecture: "RTDetrV2ForObjectDetection"
+    * Model Name: "Other"
+    * Custom Model Name: "ds4sd/docling-layout-heron"
+    * Label field: [your choice, just make it easy to remember and don't use hyphens (I think)]
+    * Batch size: [leave empty]
+    * Delegate execution?: yes
+  * Click schedule and let it run. You can check up on the status of your task by either (a) looking at the terminal window that you ran `fiftyone delegated launch` in, or (b) using the "Manage delegated operations" command from the palette.
+  * When this is done, you'll see the bounding boxes ("bboxes") for all the detections produced by the model, which supports many classes of object (see `classes_map` in [the model card documentation](https://huggingface.co/ds4sd/docling-layout-heron#inference-code-example) to learn more). 
+  * You can look closely at a sample, and you'll see the predicted object class and the "confidence" for the prediction (which ranges between 0 and 1). In the default mode, the operator returns all detections even if low confidence.
+  * So, let's set up some filters in the bar on the left-hand side of the screen. I just used the attribute "heron" to store the layout predictions (remember you were asked for this). If you've run multiple models, you can see the predictions of these models if you like.
+<img width="275" height="623" alt="image" src="https://github.com/user-attachments/assets/030e8cee-0d73-4f5e-8ea6-32dfab2d56cb" />
+
 * Introduction to Internet Archive IIIF endpoints
   * IIIF (International Image Interoperability Framework) is a collection of APIs that enables the reuse of images around the web. The APIs promise the delivery of data and metadata in consistent ways, so that users can write applications that use image data - often residing on remote servers.
   * Let's quickly look at the nice [introductory explanation from Harvard](https://iiif.harvard.edu/about-iiif/) a big user of and contributor to the IIIF project.
@@ -57,7 +82,7 @@ The rest of this document is for the day itself
   * One could imagine using this in e.g. a teaching or workshop context to collaboratively annotate and discuss a primary source (such as this one: https://iiif.archive.org/iiif/helper/manualzilla-id-7049433/)
   * Most importantly, the annotations that are created during such a session can be downloaded and reused in the context of another project, e.g. using a standard-compliant viewer.
   * In practice, this can be sometimes challenging due to client-side (browser) and server-side security issues. If you are familiar with CORS (cross-origin resource sharing) and/or CSP (Content Security Policy), these need to be considered when working with hosted IIIF servers. I find that it is helpful to have access to a server that is publicly available on the web, when we need to play around with these services.
-  * Once we are done, download the IIIF manifest containing our annotations on the service manual.
+  * Once we are done, download the IIIF manifest containing our annotations on the service manual. 
 * Working with `IMMARKUS`
   * `IMMARKUS` is another Rainer Simon joint: another IIIF-compliant tool. Unlike `liiive.now`, it supports only single user operation (though it is used in a more complex way as a component of a large project). 
   * It supports more complex annotation types as well as custom ontologies that can be used to further structure annotations on IIIF resources.
