@@ -49,6 +49,7 @@ brew install poppler # this may be different for you depending on your distro; w
 - [Install mongoDB v6.0 or later](https://www.mongodb.com/docs/manual/administration/install-community/?operating-system=linux&linux-distribution=red-hat&linux-package=default&search-linux=with-search-linux)
 - Ensure it's running (e.g. `mongod`)
 - [Tell `fiftyone` about it](https://docs.voxel51.com/user_guide/config.html#configuring-a-mongodb-connection)
+  - A common value for the `FIFTYONE_DATABASE_URI` is `mongodb://127.0.0.1:27017`.
 
 #### Optional extra steps (moondream2 VLM)
 
@@ -80,5 +81,6 @@ In a second terminal window, activate the virtual environment that you installed
 export FIFTYONE_ALLOW_LEGACY_ORCHESTRATORS=true
 fiftyone app launch
 ```
-
+ 
+Please note that if you are using an external mongoDB instance (i.e. you set a value for `FIFTYONE_DATABASE_URI`), you will also have to export that too.
 
