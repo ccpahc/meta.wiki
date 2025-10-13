@@ -8,7 +8,7 @@ You don't have to use `uv`; if you are happy creating virtual environments using
 
 If you already have Docker (or Podman) running well on your system, you will probably get a working `fiftyone` environment quicker if you [use the official Docker image linked and described here](https://hub.docker.com/r/voxel51/fiftyone).
 
-## Linux (Ubuntu 24.04.2 LTS under WSL2 on Windows 11)
+## Linux or macOS
 
 ### Installing
 
