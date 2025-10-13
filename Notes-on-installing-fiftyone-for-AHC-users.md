@@ -28,7 +28,18 @@ fiftyone plugins download https://github.com/eamonnbell-dur/pdf-loader # patched
 fiftyone plugins download https://github.com/jacobmarks/keyword-search-plugin
 fiftyone plugins download https://github.com/ehofesmann/edit_label_attributes
 fiftyone plugins download https://github.com/eamonnbell-dur/fiftyone-huggingface-plugins # patched to allow arbitrary models from Hugging Face
+```
+
+#### For Linux (Debian, Ubuntu)
+
+```
 apt install poppler-utils # this may be different for you depending on your distro; what is needed is a package providing `pdftoppm` and `pdftocairo`
+```
+
+#### For Mac (Debian, Ubuntu)
+
+```
+brew install poppler # this may be different for you depending on your distro; what is needed is a package providing `pdftoppm` and `pdftocairo`
 ```
 
 #### Optional (moondream2 VLM)
