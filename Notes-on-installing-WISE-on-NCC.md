@@ -42,7 +42,25 @@ eval "$(micromamba shell hook --shell bash)"
 
 micromamba activate wise
 
-python3 extract-features.py ~/data/my_dataset --project-dir ~/wise-projects/my_dataset_project
+python3 extract-features.py ~/data/my_dataset/ --project-dir ~/wise-projects/my_dataset_project/
 ```
 
+### `q_create_index.sh`
+
+```bash
+#!/bin/bash
+#SBATCH -N 1
+#SBATCH -c 1
+
+#SBATCH --mem=4G
+#SBATCH -p "cpu"                                                                                                                
+#SBATCH -t 00-01:30:00
+source /etc/profile
+echo "[q_create_index.sh] Activating micromamba env..."
+eval "$(micromamba shell hook --shell bash)"
+
+micromamba activate wise
+
+python3 create-index.py --project-dir ~/wise-projects/computer-chronicles/
+```
 
