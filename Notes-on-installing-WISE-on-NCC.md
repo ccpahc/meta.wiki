@@ -64,3 +64,27 @@ micromamba activate wise
 python3 create-index.py --project-dir ~/wise-projects/computer-chronicles/
 ```
 
+### `q_serve.sh`
+
+- You also need to do a tunnel or other work to actually reach the compute node that is serving the application
+- It is not clear what the minimum hardware requirements are for the server
+
+```bash
+#!/bin/bash
+
+#SBATCH -N 1
+#SBATCH -c 4
+
+#SBATCH --mem=16G
+#SBATCH -p "cpu"
+
+#SBATCH -t 00-01:30:00
+source /etc/profile
+
+echo "[q_serve.sh] Activating micromamba env..."
+eval "$(micromamba shell hook --shell bash)"
+
+micromamba activate wise
+
+python3 serve.py --project-dir ~/wise-projects/my_dataset_project/
+```
