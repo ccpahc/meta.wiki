@@ -18,6 +18,8 @@
 
 ## Sample SLURM submission scripts (for NCC)
 
+These align to the User Guide here: https://gitlab.com/vgg/wise/wise/-/blob/wise2/docs/UserGuide.md
+
 Assumes the data is at `~/data/my_dataset` and the project will be at `~/wise-projects/my_dataset_project`
 
 ### `q_extract_features.sh`
