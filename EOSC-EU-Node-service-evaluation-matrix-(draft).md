@@ -2,63 +2,46 @@
   
 Use these questions to guide the evaluation of your comparable institutional provision and fill in the matrices below. This is a first draft, assisted by Microsoft 365 Copilot (March 2026, Durham University)
 
----
 
-## Cost — Questions
+## Cost
 1. What is the pricing model (subscription, allocation, usage-based)?  
 2. How predictable are costs as usage scales?  
 3. Are there additional or hidden charges (egress, backup, runtime limits)?
 
----
+## Access 
+1. What authentication mechanism is used?
+2. What user groups (if any) have access?
+3. How do external collaborators access the service?  
 
-## Access — Questions
-1. What authentication mechanism is used?  
-2. How do external collaborators access the service?  
-3. What permission models are supported?
-
----
-
-## Resource — Questions
+## Resource
 1. What are the capacity limits (storage, compute tiers, file sizes)?  
 2. How does performance scale?  
 3. Are resources elastic or fixed?
 
----
-
-## Configurability — Questions
+## Configurability
 1. How configurable is the environment?  
 2. Are network/security settings customisable?  
 3. Can users self‑manage settings?
 
----
-
-## Data Management — Questions
+## Data Management
 1. How is data stored, versioned, and backed up?  
 2. What metadata/audit capabilities exist?  
 3. How does the service support research data lifecycle needs?
 
----
-
-## Compliance — Questions
+## Compliance
 1. What standards apply (GDPR, ISO, audits)?  
-2. Where is data stored (region/residency)?  
+2. Where is data computed and stored (region/residency)?  
 3. What retention/classification controls exist?
 
----
-
-## Usability — Questions
+## Usability
 1. How steep is the learning curve?  
-2. What support channels exist?  
-3. Are common workflows straightforward?
+2. What support and training channels exist?  
+3. Are common workflows straightforward and/or supported by examples?
 
----
-
-## Governance — Questions
+## Governance
 1. Who owns, manages, and is accountable for the service?  
 2. How are changes requested or escalated?  
 3. What support/maintenance model (SLA, uptime, response times) applies?
-
----
 
 # 1. File Sync & Share
 
