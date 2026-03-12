@@ -3,7 +3,7 @@
 Use these questions to guide the evaluation of your comparable institutional provision and fill in the matrices below.  
 This is a first draft, assisted by Microsoft 365 Copilot (March 2026, Durham University).
 
----
+Contact: Eamonn Bell <eamonn.bell@durham.ac.uk> 
 
 # Question Bank
 
