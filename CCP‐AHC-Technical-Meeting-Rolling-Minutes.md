@@ -119,7 +119,7 @@ Eamonn will draft a message to code submitters including:
 | | Consider “catch-all” public board | Team |
 | **HPC Training Adaptation** | Identify site-specific differences (Durham case) | Samantha |
 | | Explore MKDocs parameterisation | Eamonn |
-| | Contact Cosma/Dirac RSE (Gochman) | Samantha |
+| | Contact Cosma/Dirac RSE | Samantha |
 | **EOSC EU Node** | Record walkthrough | Eamonn |
 | | Collect login issues | Eamonn |
 | | Draft troubleshooting resource | Eamonn |
