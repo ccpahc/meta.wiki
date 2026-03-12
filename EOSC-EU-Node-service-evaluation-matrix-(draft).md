@@ -1,7 +1,11 @@
-# Instructions 
+# Instructions
   
-Use these questions to guide the evaluation of your comparable institutional provision and fill in the matrices below. This is a first draft, assisted by Microsoft 365 Copilot (March 2026, Durham University)
+Use these questions to guide the evaluation of your comparable institutional provision and fill in the matrices below.  
+This is a first draft, assisted by Microsoft 365 Copilot (March 2026, Durham University).
 
+---
+
+# Question Bank
 
 ## Cost
 1. What is the pricing model (subscription, allocation, usage-based)?  
@@ -43,18 +47,20 @@ Use these questions to guide the evaluation of your comparable institutional pro
 2. How are changes requested or escalated?  
 3. What support/maintenance model (SLA, uptime, response times) applies?
 
+---
+
 # 1. File Sync & Share
 
 | Aspect | EOSC EU Node | [Your Service 1] | [Your Service 2] |
 |---|---|---|---|
-| Cost | TBC |  |  |
-| Access | Federated identity (TBC) |  |  |
-| Resource | TBC quotas |  |  |
-| Configurability | Project spaces; ACLs |  |  |
-| Data Management | Research lifecycle focus (TBC) |  |  |
-| Compliance | EOSC/GAIA‑X alignment (TBC) |  |  |
-| Usability | Web UI + APIs (TBC) |  |  |
-| Governance | Service owner TBD; EOSC helpdesk & escalation (TBC) |  |  |
+| Cost | EOSC uses a credit-based access model for all services, automatically assigned on login. |  |  |
+| Access | Login uses federated institutional authentication (eduGAIN/SSO) |  |  |
+| Resource |  |  |  |
+| Configurability | The service is based on ownCloud. Users can configure shares, permissions and spaces as described in its user guide. |  |  |
+| Data Management |  |  |  |
+| Compliance | EOSC EU Node operates within a GDPR‑compliant EU environment, run by EC DG CONNECT and partners. |  |  |
+| Usability | Documentation describes the web interface (navigation sidebar, search, sharing controls), indicating a standard browser‑based UX. |  |  |
+| Governance | Operated by the European Commission (DG CONNECT) with support via the EOSC Helpdesk. |  |  |
 
 **CCP-AHC Use Cases:**  
 - Collaborative corpus development  
@@ -67,14 +73,14 @@ Use these questions to guide the evaluation of your comparable institutional pro
 
 | Aspect | EOSC EU Node | [Your Service 1] | [Your Service 2] |
 |---|---|---|---|
-| Cost | TBC |  |  |
-| Access | Federated login |  |  |
-| Resource | CPU/GPU profiles; session length (TBC) |  |  |
-| Configurability | Images; extensions (TBC) |  |  |
-| Data Management | Project storage; dataset mounts (TBC) |  |  |
-| Compliance | EOSC/GAIA‑X (TBC) |  |  |
-| Usability | Browser-based; easy onboarding (TBC) |  |  |
-| Governance | EOSC Notebook operations team (TBC) |  |  |
+| Cost | EOSC uses a credit-based access model for all services, automatically assigned on login. |  |  |
+| Access | Login uses federated institutional authentication (eduGAIN/SSO) |  |  |
+| Resource |  |  |  |
+| Configurability | The service uses Jupyter technnologies. |  |  |
+| Data Management |  |  |  |
+| Compliance | GDPR‑compliant environment. |  |  |
+| Usability | Browser‑based JupyterLab/Jupyter Notebooks UI, with user guides provided. |  |  |
+| Governance | Operated by the European Commission (DG CONNECT) with support via the EOSC Helpdesk. |  |  |
 
 **CCP-AHC Use Cases:**  
 - Text mining and computational linguistics  
@@ -87,14 +93,14 @@ Use these questions to guide the evaluation of your comparable institutional pro
 
 | Aspect | EOSC EU Node | [Your Service 1] | [Your Service 2] |
 |---|---|---|---|
-| Cost | TBC |  |  |
-| Access | Federated access (TBC) |  |  |
-| Resource | Max file size; throughput; resumability (TBC) |  |  |
-| Configurability | Expiry; password; metadata (TBC) |  |  |
-| Data Management | Checksums; integrity (TBC) |  |  |
-| Compliance | EOSC/GAIA‑X (TBC) |  |  |
-| Usability | Simple UI; low friction (TBC) |  |  |
-| Governance | EOSC operations (TBC) |  |  |
+| Cost | EOSC uses a credit-based access model for all services, automatically assigned on login. |  |  |
+| Access | Login uses federated institutional authentication (eduGAIN/SSO) |  |  |
+| Resource |  |  |  |
+| Configurability |  |  |  |
+| Data Management |  |  |  |
+| Compliance | GDPR‑aligned EOSC environment. |  |  |
+| Usability | User guide available (FileSender). |  |  |
+| Governance | Operated by the European Commission (DG CONNECT) with support via the EOSC Helpdesk. |  |  |
 
 **CCP-AHC Use Cases:**  
 - Sharing large TIFF/RAW image batches  
@@ -107,14 +113,14 @@ Use these questions to guide the evaluation of your comparable institutional pro
 
 | Aspect | EOSC EU Node | [Your Service 1] | [Your Service 2] |
 |---|---|---|---|
-| Cost | TBC |  |  |
-| Access | Federated identity; RBAC (TBC) |  |  |
-| Resource | VM flavours, quotas, GPU (TBC) |  |  |
-| Configurability | Images; networking; security groups (TBC) |  |  |
-| Data Management | Volume mounts; snapshots (TBC) |  |  |
-| Compliance | EOSC/GAIA‑X (TBC) |  |  |
-| Usability | Dashboard + CLI (TBC) |  |  |
-| Governance | EOSC VM infrastructure team (TBC) |  |  |
+| Cost | EOSC uses a credit-based access model for all services, automatically assigned on login. |  |  |
+| Access | Login uses federated institutional authentication (eduGAIN/SSO) |  |  |
+| Resource |  |  |  |
+| Configurability | Uses OpenStack, supporting standard image and network configuration.  |  |  |
+| Data Management |  |  |  |
+| Compliance | GDPR‑compliant compute environment. |  |  |
+| Usability | Standard VM dashboards referenced in documentation (OpenStack guides). |  |  |
+| Governance | Provided through EC DG CONNECT with technical operations. Escalation via Helpdesk.  |  |  |
 
 **CCP-AHC Use Cases:**  
 - Custom OCR pipelines (Tesseract, ABBYY)  
@@ -127,14 +133,14 @@ Use these questions to guide the evaluation of your comparable institutional pro
 
 | Aspect | EOSC EU Node | [Your Service 1] | [Your Service 2] |
 |---|---|---|---|
-| Cost | TBC |  |  |
-| Access | Federated RBAC (TBC) |  |  |
-| Resource | Node pools; autoscaling; GPU (TBC) |  |  |
-| Configurability | Ingress; storage classes; add-ons (TBC) |  |  |
-| Data Management | PVs; snapshots; backups (TBC) |  |  |
-| Compliance | EOSC/GAIA‑X (TBC) |  |  |
-| Usability | Kubernetes-native workflows (TBC) |  |  |
-| Governance | EOSC container services operations (TBC) |  |  |
+| Cost | EOSC uses a credit-based access model for all services, automatically assigned on login. |  |  |
+| Access | Login uses federated institutional authentication (eduGAIN/SSO) |  |  |
+| Resource |  |  |  |
+| Configurability | Uses OKD/Kubernetes. (CHECK) |  |  |
+| Data Management |  |  |  |
+| Compliance | GDPR‑aligned compute/storage environment. |  |  |
+| Usability | Kubernetes documentation and user guide provided. |  |  |
+| Governance | Managed within EOSC Infrastructure Services; escalation via helpdesk. |  |  |
 
 **CCP-AHC Use Cases:**  
 - Microservices for large-scale text processing  
@@ -147,19 +153,17 @@ Use these questions to guide the evaluation of your comparable institutional pro
 
 | Aspect | EOSC EU Node | [Your Service 1] | [Your Service 2] |
 |---|---|---|---|
-| Cost | TBC |  |  |
-| Access | Approval workflow; chain-of-custody |  |  |
-| Resource | Device capacity; ingest throughput (TBC) |  |  |
-| Configurability | Dataset mapping; manifests (TBC) |  |  |
-| Data Management | Validation logs; integrity checks (TBC) |  |  |
-| Compliance | EOSC/GAIA‑X (TBC) |  |  |
-| Usability | Operational workflow; logistics (TBC) |  |  |
-| Governance | EOSC ingest coordination (TBC) |  |  |
+| Cost | EOSC uses a credit-based access model for all services, automatically assigned on login. |  |  |
+| Access | Login uses federated institutional authentication (eduGAIN/SSO) |  |  |
+| Resource |  |  |  |
+| Configurability | Tools include FTS3 and GridFTP (check) |  |  |
+| Data Management |  |  |  |
+| Compliance | EOSC environment is GDPR‑compliant. |  |  |
+| Usability | User guides available for Bulk Data Transfer tools. |  |  |
+| Governance | Managed by EOSC; support via Helpdesk.  |  |  |
 
-**DH Use Cases:**  
+**CCP-AHC Use Cases:**  
 - Digitisation backlogs (TB–PB scale)  
 - Audiovisual archive transfer  
 - Migrating legacy collections into research storage  
-
-
 
