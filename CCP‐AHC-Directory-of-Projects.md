@@ -5,6 +5,8 @@ We view this as allowing the broader community to see the variety of codes that 
 
 Over the coming months, we will grow this list, and select from it projects for further development based on community input, levels of engagement by the project stakeholders, and the strategic priorities of CCP-AHC inline with the UK DRI landscape more generally. 
 
+## CodeMeta
+
 All projects relevant to aims of CCP-AHC are welcome to be listed here, regardless of further engagement with the project, though if you would like for your project to be delisted at any time please contact [ccpahc@durham.ac.uk](mailto:ccpahc@durham.ac.uk). 
 
 In order to prepare for the publication of the projects on the CCP-AHC website, CCP-AHC RSEs have been working to prepare CodeMeta metadata for each of the submitted projects (https://github.com/meta/issues/3).
