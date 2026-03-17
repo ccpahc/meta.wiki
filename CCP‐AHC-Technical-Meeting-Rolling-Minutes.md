@@ -138,3 +138,155 @@ Eamonn will draft a message to code submitters including:
 ---
 
 _Minutes prepared from transcript by Copilot using EB prompt._
+
+---
+
+# 2026-02-24
+
+Meeting took place online (Microsoft Teams)
+Present: Eamonn, Samantha, Emily, Karina
+
+## Executive Summary
+
+The meeting focused on three major strands of work for CCPAHC technical delivery:
+
+- **Whisper ASR case study and next‑step technical development** — led by *Samantha Finnigan*, with strategic input from *Eamonn Bell* and *Karina Rodriguez Echavarria*. Discussion covered Whisper on Bede, parameter optimisation, detection of transcription errors, and documentation/deployment opportunities.
+- **Galaxy workflows** — highlighted as a stepping‑stone platform for DH workflows. Tasks include onboarding RSEs, wrapping tools, and shaping a future DH subdomain.
+- **Review and prioritisation of open technical tasks** — including CodeMeta work for submitted codes (high priority), fixing the Galaxy OpenRefine tool, and testing VGG's **Wise** deployment on the EOSC EU node.
+
+Emphasis was placed on coordination across DH infrastructure, researcher onboarding, and ensuring case‑study work aligns with CCP-AHC priorities.
+
+---
+
+## 1. Whisper / ASR Work on BEDE
+
+### Progress and Observations
+
+*Samantha* presented a **draft case study** based on a corpus of **892 patient‑experience audio files**, now running with Whisper on Bede.
+
+Key challenges:
+
+- Background music, fade‑ins, and variable audio quality causing hallucinated ASR outputs.
+- Repeated hallucination loops (e.g., “the doctor came into the room…”) due to high‑confidence incorrect tokens.
+- Experiments conducted with **VAD**, **temperature**, **beam size**, and **best_of** parameters.
+- No systematic parameter search framework; manual verification still required.
+
+### Technical Gaps and Opportunities
+
+- Systematic parameter optimisation (grid search when ground truth available).
+- Tools to detect transcription loops or anomalies at scale.
+- Clear documentation/examples for Whisper within CCP-AHC.
+- Better debugging pipelines and clearer definitions of “optimal” parameters.
+
+### Dissemination and Alignment
+
+- Bede case study due end‑March.
+- CCP-AHC output must add value beyond Bede.
+- CCP-AHC identified need for Whisper should be cited in the use case.
+
+---
+
+## 2. Galaxy Workflows (usegalaxy.eu)
+
+### Rationale and Strategic Importance
+
+Galaxy is positioned as:
+
+- A **low‑barrier prototype environment** for DH workflows.
+- A mechanism for **democratising access** to AI/automation for researchers without HPC access.
+- A potential **UK or EU DH Galaxy subdomain**.
+
+### Skills and Onboarding
+
+- Onboarding RSEs is a near‑term priority (login, upload data, run sample workflows).
+- Competent programmers should get familiar within a few days.
+
+### Medium‑Term Vision
+
+- Need for a **Galaxy champion** within Durham/CCP-AHC?
+- Skills required: tool wrapping (XML), plugin development, remote compute integration, workflow scaling.
+- Galaxy lowers barriers for researchers who can't yet articulate HPC workflows.
+
+---
+
+## 3. Task Review and Prioritisation
+
+### High‑Priority Items
+
+- **CodeMeta integration for  codes**  
+  Owner: *Emily* (coordinated by Samantha)  
+  Target: progress in next 2–3 weeks.
+
+### Other Tasks
+
+- **Galaxy onboarding**
+- **Fix OpenRefine Galaxy tool** (multigroup demand; likely shutdown‑behaviour issue; requires debugging)
+- **Deployment of Wise (VGG image‑search) on EOSC EU node**  
+  Tasks: provision GPU VM, verify permissions/roles, create TOSCA/YAML deployment descriptor  
+  Use cases: CLIP‑based similarity search for collections with infrequent updates
+- Investigate GPU availability on EOSC
+- Prepare CCPAHC meeting on EOSC onboarding
+- Explore cross‑institution use of Galaxy (e.g., Biosciences)
+
+---
+
+## Actions
+
+### Whisper / ASR Work (BEDE)
+
+| Task | Owner |
+|------|-------|
+| Create framework for parameter optimisation (temperature, beam size, loop‑detection tooling) | TBD |
+| Develop documentation + example scripts for Whisper on BEDE/other platforms | Samantha |
+| Investigate speaker diarisation workflow extension | TBD |
+| Produce public‑facing write‑up/blog aligned with CCPAHC roadmap | Samantha; oversight: Eamonn |
+| Develop portability scripts (BEDE → Dawn → Hamilton → KCL, etc.) | TBD |
+| Improve batching strategy for short Whisper jobs (reduce Slurm overhead) | Samantha |
+
+### Galaxy Work
+
+| Task | Owner |
+|------|--------|
+| Onboard RSEs to usegalaxy.eu (login, sample workflow, data I/O) | All |
+| Fix OpenRefine Galaxy tool | TBD |
+| Scope role of UK DH Galaxy Champion | Eamonn |
+| Investigate Biosciences’ Galaxy usage | TBD |
+
+### CodeMeta
+
+| Task | Owner |
+|------|--------|
+| Implement CodeMeta extraction + integration for submissions | Emily (primary), coordinated by Samantha |
+
+### Wise Deployment / EOSC EU Node
+
+| Task | Owner |
+|------|--------|
+| Deploy test instance of Wise | Likely Samantha; advising: Eamonn |
+
+### EOSC EU Node Onboarding
+
+| Task | Owner |
+|------|--------|
+| Prepare community workshop for live login testing | Eamonn |
+| Draft guidance for institutions on EOSC attribute release | Eamonn + Karina |
+
+### Cross‑Project / Strategic
+
+| Task | Owner |
+|------|--------|
+| Coordinate with Bede project owners on overlap with CCP-AHC | Samantha |
+| Review need for Galaxy training (e.g., tool‑dev course) | Samantha (assessment), Eamonn (strategy) |
+| Identify cross‑institution interest in transcription workflows (KCL, Sheffield, etc.) | Eamonn |
+
+---
+
+## Ambiguities / Flags
+
+- Scope of Galaxy onboarding (depth, workflows) undefined.
+- Long‑term maintenance responsibilities for Galaxy tools unassigned.
+- Need coordination to ensure Whisper work integrates with Bede case‑study outputs.
+
+---
+
+_Minutes generated from transcript by Copilot using EB prompt._
