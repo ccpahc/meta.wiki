@@ -1,6 +1,6 @@
 # 10 March 2026
 
-Meeting took place online (Microsoft Teams)
+Meeting took place online (Microsoft Teams)  
 Present: Eamonn, Samantha, Emily
 
 ## Executive Summary
@@ -143,7 +143,7 @@ _Minutes prepared from transcript by Copilot using EB prompt._
 
 # 2026-02-24
 
-Meeting took place online (Microsoft Teams)
+Meeting took place online (Microsoft Teams)  
 Present: Eamonn, Samantha, Emily, Karina
 
 ## Executive Summary
