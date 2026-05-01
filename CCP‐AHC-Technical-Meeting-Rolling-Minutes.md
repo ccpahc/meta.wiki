@@ -1,3 +1,111 @@
+# 21 April 2026  
+
+Meeting took place online (Microsoft Teams)  
+Present: Eamonn, Thomas, Emily, Karina
+
+## Executive Summary
+
+The meeting centred on a technical walkthrough of deploying the WISE image search application within the EOSC/EU container infrastructure, led by **Emily **. The group reviewed the current deployment approach (container-based, using TOSCA), discussed costs and performance trade-offs (CPU vs GPU), and explored future directions. Key themes included: whether and how to support GPU-based, one-off indexing jobs; improving data ingestion directly from IIIF/IA collections rather than static ZIPs; enriching metadata in the UI; and potential engagement with the WISE maintainers to contribute EOSC-focused deployment documentation. Several exploratory and preparatory actions were identified, alongside a broader horizon scan of related CCP-AHC technical strands (Galaxy, ASR benchmarking, training, and staffing).
+
+---
+
+## Detailed Discussion Breakdown
+
+### 1. Current WISE Deployment (Demonstration)
+- **Emily** presented:
+  - A working deployment of WISE on EOSC using containers defined via a TOSCA YAML file.
+  - Use of persistent volumes and an overridden container entry point to:
+    - Pull images and vectors from GitHub 
+    - Then launch the web app via `serve.py`.
+  - No custom Docker image was required; configuration is achieved by overriding the entry command in TOSCA.
+- **Eamonn** emphasised the value of seeing the user-facing interface early to contextualise the infrastructure discussion.
+
+### 2. Architecture and Access
+- The application is:
+  - Deployed in the cloud,
+  - Publicly accessible via a generated endpoint (no login required for the UI),
+  - Protected at the control-plane level (login required for container management).
+- Subdomains/endpoints are partially auto-generated but configurable in TOSCA (per Emily).
+
+### 3. Compute Sizing, Cost, and Performance
+- **Emily** outlined costs:
+  - Minimum CPU-only deployment: ~22 cores, ~5 credits/day.
+  - GPU-enabled nodes: hundreds of credits/day.
+- Indexing was done manually on Emily’s laptop (slow, CPU-only).
+- **Key discussion points:**
+  - GPU is likely needed for scalable indexing and possibly for query embedding at scale.
+  - For small numbers of users and images, CPU-only query embedding may be acceptable.
+  - Caching results of GPU-intensive indexing was strongly recommended to avoid repeat costs.
+
+### 4. Indexing as a First-Class EOSC Task (Open Question)
+- **Eamonn’s proposal:**
+  - Treat indexing as a one-off, GPU-intensive job that runs once, writes to shared storage, and then terminates.
+- **Open technical uncertainty:**
+  - Whether TOSCA can express “run-once” containers distinct from long-running services.
+  - Emily had not found a way to do this yet.
+- Agreement that TOSCA documentation/specification needs investigation.
+
+### 5. Data Ingestion from IIIF / IA
+- Current approach uses pre-downloaded image bundles.
+- **Future direction proposed by Eamonn:**
+  - Accept a IIIF/IA collection manifest or URL directly.
+- **Emily’s experience:**
+  - Collections-of-collections caused complications; generic download scripts struggle here.
+- Consensus:
+  - Full generality may be unrealistic.
+  - A pragmatic script-based approach may be sufficient, with limitations documented.
+
+### 6. Metadata Enrichment
+- Currently, WISE mostly displays filenames.
+- **Eamonn** suggested:
+  - Extract and surface richer IA/IIIF metadata (title, date, etc.) from manifests in the UI.
+- This was positioned as a potential enhancement rather than a firm commitment.
+
+### 7. Engagement with the WISE Project
+- **Eamonn’s suggestion:**
+  - Contact WISE maintainers to:
+    - Inform them that their container runs successfully on EOSC,
+    - Potentially contribute deployment instructions for EOSC/EU nodes.
+- **Emily’s position:**
+  - Prefer to experiment further and clarify the technical story before making contact.
+
+### 8. Broader Horizon Scan (Other CCP-AHC Work)
+- **Galaxy**
+  - Emily noted EOSC’s ability to deploy Galaxy portals on clusters.
+  - Eamonn discussed Galaxy’s role in EOSC (usegalaxy.eu) and why running a new UK instance is unlikely in the short term.
+- **ASR Benchmarking**
+  - Mentioned as unassigned; linked to earlier Bede work and library collaborations (Eamonn).
+- **Staffing**
+  - Ongoing to identify Galaxy expertise within STFC; Eamonn to escalate with a co-investigator.
+- **Training and Maturity Models**
+  - Training resources ongoing (Eamonn and Samantha).
+  - Project maturity taxonomy and evaluation matrix acknowledged as low priority right now.
+
+---
+
+## Project Management Actions
+
+| Category | Task | Owner |
+|-------|------|-------|
+| WISE / Infrastructure | Investigate whether TOSCA supports one-off / run-once containers for GPU-intensive indexing (documentation/spec review). **Ambiguity:** unclear if technically possible. | Emily Wilkinson |
+| WISE / Infrastructure | Explore adapting existing WISE container entry point (or a new one) to perform indexing as a discrete step writing to persistent storage. **Unclear if this becomes a formal task yet.** | Emily Wilkinson |
+| Data Ingestion | Prototype or document an approach to ingest images from an IA/IIIF manifest or collection URL instead of a static ZIP. **Ambiguity:** scope and robustness not yet defined. | Emily Wilkinson |
+| WISE / Features | Identify opportunities to extract and display richer IA/IIIF metadata (e.g. title, date) in the WISE UI. **Exploratory – not yet a committed task.** | Unassigned |
+| Collaboration / Outreach | Identify an appropriate place in WISE documentation to describe EOSC/EU deployment; prepare for potential engagement with WISE maintainers. | Emily Wilkinson (with Eamonn Bell) |
+| Governance / Tracking | Create or update GitHub issues to capture the above exploratory tasks, explicitly flagging uncertainties and assumptions. | Eamonn Bell |
+| Horizon Scanning | Keep ASR benchmarking task visible; clarify ownership and relevance to CCP-AHC. **Unassigned and low clarity.** | Unassigned |
+| Capability Building | Escalate internally to identify STFC staff with Galaxy expertise for CCP-AHC in-kind contribution. | Eamonn Bell |
+
+---
+
+## Notes on Uncertainty
+- Several “tasks” discussed are exploratory rather than fully agreed deliverables.
+- In particular:
+  - One-shot GPU indexing via TOSCA,
+  - Generic IA collection ingestion,
+  - Metadata enrichment,
+  should be tracked as **investigations/spikes** rather than delivery commitments until clarified.
+
 # 10 March 2026
 
 Meeting took place online (Microsoft Teams)  
@@ -141,7 +249,7 @@ _Minutes prepared from transcript by Copilot using EB prompt._
 
 ---
 
-# 2026-02-24
+# 24 February 2026
 
 Meeting took place online (Microsoft Teams)  
 Present: Eamonn, Samantha, Emily, Karina
