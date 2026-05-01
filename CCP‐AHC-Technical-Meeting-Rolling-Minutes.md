@@ -5,7 +5,7 @@ Present: Eamonn, Thomas, Emily, Karina
 
 ## Executive Summary
 
-The meeting centred on a technical walkthrough of deploying the WISE image search application within the EOSC/EU container infrastructure, led by **Emily **. The group reviewed the current deployment approach (container-based, using TOSCA), discussed costs and performance trade-offs (CPU vs GPU), and explored future directions. Key themes included: whether and how to support GPU-based, one-off indexing jobs; improving data ingestion directly from IIIF/IA collections rather than static ZIPs; enriching metadata in the UI; and potential engagement with the WISE maintainers to contribute EOSC-focused deployment documentation. Several exploratory and preparatory actions were identified, alongside a broader horizon scan of related CCP-AHC technical strands (Galaxy, ASR benchmarking, training, and staffing).
+The meeting centred on a technical walkthrough of deploying the WISE image search application within the EOSC/EU container infrastructure, led by Emily. The group reviewed the current deployment approach (container-based, using TOSCA), discussed costs and performance trade-offs (CPU vs GPU), and explored future directions. Key themes included: whether and how to support GPU-based, one-off indexing jobs; improving data ingestion directly from IIIF/IA collections rather than static ZIPs; enriching metadata in the UI; and potential engagement with the WISE maintainers to contribute EOSC-focused deployment documentation. Several exploratory and preparatory actions were identified, alongside a broader horizon scan of related CCP-AHC technical strands (Galaxy, ASR benchmarking, training, and staffing).
 
 ---
 
