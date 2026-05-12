@@ -1,3 +1,201 @@
+# 5 May 2026  
+
+Meeting took place hybrid (Microsoft Teams)  
+Present: Eamonn (online), Emily (MJC), Samantha (MJC)
+
+## Executive Summary
+
+The meeting focused on progressing multiple technical workstreams, particularly:
+
+- Discussing **WISE deployment on EOSC infrastructure**, including GPU-based indexing strategy and documentation readiness.
+- Coordinating **Galaxy-related activities**, including training (Galaxy Training Academy) and identifying internal expertise.
+- Initiating and prioritising **vision-language model (VLM) deployment on Hamilton and Bede systems**.
+- Continuing **CodeMeta adoption and repository listing work**, with a near-term goal of publishing a minimal public index.
+- Planning for upcoming **training events, summer school contributions, and the September Town Hall**.
+
+Several tasks remain exploratory or underspecified (e.g. ASR benchmarking revisit, Manchester training support), and some require clarification or confirmation before formal issue creation.
+
+---
+
+## Detailed Discussion Breakdown
+
+### 1. WISE Deployment (EOSC EU)
+
+- **Emily** demonstrated progress deploying WISE on EOSC infrastructure.
+- Key technical constraint identified:
+  - GPU-intensive indexing phase → proposal to use ephemeral GPU containers, then revert to CPU.
+- Short-term goal:
+  - Produce installation instructions for WISE on EOSC EU Node and share with WISE team.
+  - Engage WISE maintainers about contributing documentation.
+- Existing GitHub issue already covers WISE work; **no new issue required**.
+- Multiple related improvements (containerisation, scripts) should be consolidated under this issue.
+
+---
+
+### 2. Galaxy Workstream
+
+#### 2.1 Galaxy Training Academy (week of 18 May)
+- Introduced by **Eamonn**:
+  - Global self-paced training with CCP/DISKAH running a **UK cohort Slack channel**.
+- Objectives:
+  - Build community visibility.
+  - Gather feedback on training content.
+  - Support peer-learning rather than formal technical support.
+- Expected involvement:
+  - ~3–4 hours participation recommended.
+  - Focus on **Digital Humanities (DH) tutorials**.
+
+**Assignments (informal)**:
+- **Emily / team members**: optional participation.
+- **Karina + Eamonn**: coordinating cohort.
+
+#### 2.2 Galaxy Capability Development
+- Two levels identified:
+  - End-user workflows (training focus)
+  - Administration/tool wrapping (strategic capability gap)
+- Upcoming opportunity:
+  - Galaxy Conference (France, late June) + hackathon (25–26 June)
+- Plan:
+  - Eamonn attending in person
+  - Potential remote participation by team
+  - Build internal capability for tool wrapping and Galaxy deployment.
+    - No defined owner for admin-level Galaxy capability development.
+
+---
+
+#### 2.3 Identifying Galaxy Expertise (STFC)
+
+- Lack of identified Galaxy support expertise in STFC; to escalate
+
+---
+
+### 3. Vision-Language Models (VLM) and GPU Work
+
+#### 3.1 Hamilton (Durham HPC)
+
+- GPUs now available and usable in testing
+- Proposed task
+  - Test deployment of **KCL Batch Visual Question Answering (VQA)** tool.
+  - Produce:
+    - Performance benchmarks (throughput, VRAM)
+    - Deployment documentation
+- Initial testing
+  - Demonstrate capability at **DH Town Hall**
+  - Enable “clinic-style” onboarding for researchers.
+
+---
+
+#### 3.2 UvA / vLLM-based Workflow (Lower Priority)
+
+- Alternative VLM pipeline (University of Virginia):
+- More maintainable, flexible, modern architecture.
+- Dependencies:
+  - Bede documentation for vLLM (currently incomplete)
+
+---
+
+#### 3.3 Strategic Direction
+
+- Potential to develop Bede as DH platform
+- Future idea:
+  - Workshops / clinics for DH users, testing first at Durham
+
+---
+
+### 4. CodeMeta / Repository Listing
+
+- Progress update from Emily:
+  - Pull requests being submitted to repositories.
+  - Low response rate so far 
+  - Continue submissions regardless of response.
+- Short-term goal (Eamonn):
+  - By early June:
+    - Publish **minimal public list of repositories + maintainers** (not full HTML CodeMeta interface).
+- Implementation:
+  - Manual Markdown-based addition to the site acceptable.
+  - CodeMeta remains source of truth.
+
+**Owner**:
+- **Emily*
+
+---
+
+### 5. Training and External Engagement
+
+#### 5.1 RSE / AHC Summer School (June–July)
+- Potential CCP contribution:
+  - Port training materials or support infrastructure.
+  - Unclear whether Manchester wants CCP support
+- Action:
+  - Eamonn to clarify with organisers and Manchester Research IT
+
+---
+
+#### 5.2 UK DRI meeting (early June)
+
+- Mentioned by **Eamonn**.
+- Strategic importance: positioning CCP-AHC over the next 3-5 years
+
+---
+
+### 6. Town Hall Planning (September 16–17 2026)
+
+- Location: STFC Rutherford Appleton Laboratory (Didcot).
+- Format:
+  - 16th afternoon: technical/training sessions.
+  - 17th: main event (presentations, discussions).
+- Objectives:
+  - Inform **5-year roadmap and funding case**.
+  - Assess project portfolio and collaborators.
+
+- RSEs should prioritise:
+  - Understanding stakeholders
+  - Identifying strengths, gaps, collaboration opportunities
+
+---
+
+### 7. Open Issues Review
+
+- **High priority**:
+  - CodeMeta activities progressing.
+- **Mid priority**:
+  - Training resource for RSE summer school issue (#7):
+    - Underspecified
+    - Priority to be increased pending clarification.
+
+---
+
+## Potential Tasks
+
+| Category | Task | Owner |
+|----------|------|-------|
+| Infrastructure | Develop WISE deployment documentation for EOSC EU node and share | Emily |
+| Infrastructure | Explore GPU container approach for WISE indexing | Emily |
+| Documentation | Tip WISE maintainers for EOSC deployment docs | Eamonn |
+| Training | Participate in Galaxy Training Academy (UK cohort Slack, DH tutorials) | Team |
+| Capability Development | Build Galaxy admin/tool-wrapping capability within team | Unassigned (needs owner) |
+| Stakeholder Engagement | Identify Galaxy expertise within STFC via escalation | Eamonn |
+| HPC / AI | Deploy KCL VQA tooling on Hamilton and benchmark performance | Emily |
+| HPC / AI | Prepare VLM deployment documentation for Hamilton users | Emily |
+| HPC / AI | Assess UvA/VLLM workflow and Bede portability | Emily / Team |
+| Documentation | Follow up on missing Bede VLLM documentation | Emily (via Karen/Nicholas) |
+| Outreach | Prepare lightning talk on VLM capabilities | Eamonn |
+| Project Delivery | Continue CodeMeta pull requests across repositories | Emily |
+| Project Delivery | Create interim public list of repositories (Markdown site) | Emily |
+| Training Coordination | Confirm whether Manchester wants CCP training support | Eamonn |
+| Strategy | Prepare inputs for national compute discussion | Eamonn |
+
+---
+
+## Flagge Gaps
+
+- **ASR benchmarking revisit**: mentioned but not discussed or assigned.
+- **Galaxy admin capability**: recognised need but no owner or plan.
+- **GPU container feasibility for WISE**: not technically validated yet.
+- **Some tasks may not yet exist as GitHub issues**: explicitly noted by Eamonn—require formalisation.
+
+---
+
 # 21 April 2026  
 
 Meeting took place online (Microsoft Teams)  
@@ -266,7 +464,7 @@ Emphasis was placed on coordination across DH infrastructure, researcher onboard
 
 ---
 
-## 1. Whisper / ASR Work on BEDE
+## 1. Whisper / ASR Work on Bede
 
 ### Progress and Observations
 
@@ -340,15 +538,15 @@ Galaxy is positioned as:
 
 ## Actions
 
-### Whisper / ASR Work (BEDE)
+### Whisper / ASR Work (Bede)
 
 | Task | Owner |
 |------|-------|
 | Create framework for parameter optimisation (temperature, beam size, loop‑detection tooling) | TBD |
-| Develop documentation + example scripts for Whisper on BEDE/other platforms | Samantha |
+| Develop documentation + example scripts for Whisper on Bede/other platforms | Samantha |
 | Investigate speaker diarisation workflow extension | TBD |
 | Produce public‑facing write‑up/blog aligned with CCPAHC roadmap | Samantha; oversight: Eamonn |
-| Develop portability scripts (BEDE → Dawn → Hamilton → KCL, etc.) | TBD |
+| Develop portability scripts (Bede → Dawn → Hamilton → KCL, etc.) | TBD |
 | Improve batching strategy for short Whisper jobs (reduce Slurm overhead) | Samantha |
 
 ### Galaxy Work
