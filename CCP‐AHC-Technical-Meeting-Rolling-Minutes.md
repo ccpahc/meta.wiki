@@ -1,7 +1,191 @@
 
+#  30 June 2026  
+
+**Attendees:** Eamonn Bell (Teams), Samantha Finnigan (Teams), Emily Wilkinson (Teams), Clare Collyer (Teams) 
+
+## Executive Summary
+
+The meeting focused primarily on backlog grooming, GitHub issue management, and improving project tracking structures rather than reviewing substantial new technical deliverables. The team reviewed existing GitHub issues, closed completed work, created new epic structures, clarified issue ownership and priorities, and introduced a new mechanism for identifying under-specified work items. 
+
+Key outcomes included:
+
+- Agreement to close the EOSC-related issue associated with the completed blog post and create a broader EOSC/EOSC EU Node epic structure. 
+- Creation of epic-based organisation for both EOSC and Galaxy-related workstreams. 
+- Review of progress on the Galaxy–IIIF integration work, identifying metadata handling limitations and a likely need for a dedicated Galaxy import tool. 
+- Progress review of the CodeMeta work, with recognition that most original objectives have been completed. 
+- Discussion of a future public-facing software directory and its possible treatment as a separate epic. 
+- Introduction of a new GitHub label/process for identifying issues that require further specification before active development. 
+- Reprioritisation of several backlog items and clarification of assignment and contribution workflows. 
+- Discussion of future speech recognition and AI-for-science activities, including potential use cases from forthcoming PhD projects using Imperial War Museum oral history collections. 
+- Agreement that the backlog is now in a substantially better-organised state than before the meeting. 
+
+
+## 1. Meeting Administration
+
+- The team noted that notes from a previous meeting were missing from the rolling minutes. 
+- Clare Collyer to catch up and update the missing records. 
+ 
+
+---
+
+## 2. EOSC Workstream Restructuring
+
+
+Emily reviewed an EOSC-related GitHub issue (#4), noting that it was poorly scoped and difficult to determine whether it represented a completed task or an ongoing area of interest. 
+
+- Agreement reached to:
+  - Close the existing issue.
+  - Create an EOSC competency/tools epic.
+  - Link related tasks under the new structure. 
+
+---
+
+## 3. GitHub Governance and Issue Taxonomy
+
+A substantial portion of the meeting focused on improving GitHub workflow practices. 
+
+### Improvements Agreed
+
+- Use epics as containers for larger workstreams.
+- Link child issues to parent epics.
+- Create clearer work hierarchies.
+- A new Galaxy infrastructure/competency epic was proposed and populated with existing Galaxy-related work. 
+- Many issues currently represent ideas rather than actionable tasks.
+- There is no simple way to distinguish mature work from undeveloped concepts.
+- Introduce a label such as `Requires Detail` and `Under-specified`
+
+This was accepted in principle and began being applied during the meeting. 
+
+---
+
+## 4. Galaxy + IIIF Integration
+
+Work completed by Emily
+
+- Created a test Galaxy workflow. 
+- Imported data from a IIIF repository (Edis photographic negatives collection). 
+- Tested extraction of identifiers and metadata. 
+
+Metadata quality issues were identified:
+
+- Metadata fields were inconsistent. 
+- Dataset labels frequently defaulted to meaningless values (often simply "1"). 
+- Many imported identifiers were not useful. 
+- Useful labels existed in manifests but were not exposed via the current import approach. 
+
+Eamonn proposed:
+
+- Moving beyond repository-based imports. 
+- Developing a dedicated Galaxy data-import tool. 
+- Allowing richer metadata selection and mapping during import. 
+- Potential collaboration with developers in Germany and Switzerland who share similar requirements. 
+
+
+---
+
+## 5. CodeMeta Activities
+
+
+The team reviewed the CodeMeta issue.
+
+Consensus:
+
+- Most of the original deliverables have been completed. 
+- Repository structure and standards are largely established. 
+- Existing issue checklist is effectively complete. 
+
+Discussion led by Eamonn:
+
+- The larger objective is not merely CodeMeta generation. 
+- The end goal is a public-facing software directory of community codes. 
+
+Potential New Epic: Community Code Directory
+
+
+## 6. Wave 2 Community Onboarding
+
+Update from Eamonn Bell:
+
+- Approximately 15–16 prospective participants remain to be contacted. 
+- Invitations have not yet been sent. 
+- A mail merge has been drafted but contact details still need to be gathered. 
+- Invite candidates to submit via the standard software submission form. 
+- Do not bypass the established workflow. 
+
+---
+
+## 7. Contribution Workflow Improvements
+
+All reviewed GitHub collaboration practices. Agreement to:
+
+- Prefer branches in shared repositories rather than personal forks where possible. 
+- Document branch naming conventions. 
+- Update `CONTRIBUTING.md` guidance accordingly. 
+- Feature branch names should begin with issue numbers. 
+- Example convention documented during the meeting. 
+
+---
+
+## 8. HPC Training Resources
+
+Discussion led by Eamonn.
+
+### Findings
+
+Issue:
+- Adapt introductory HPC training resources for multi-site deployment. 
+
+Status:
+- No longer time-critical. 
+- Original opportunity has passed. 
+- External stakeholders chose AWS infrastructure rather than requesting project support. 
+
+Therefore: 
+
+- Reduce priority. 
+- Keep the issue open as a future opportunity. 
+- Maintain connection with EOSC training-cluster work. 
+
+---
+
+## 9. Speech Recognition and AI Activities
+
+
+Eamonn Bell reported two new PhD students are expected to start in October. Their work will use a UK GLAM oral history project. They are likely users of speech-recognition infrastructure developed at Durham/N8 CIR.
+
+Potential future need for:
+
+- Data movement discussions. 
+- Technical conversations with Imperial War Museum staff. 
+- Expansion of project speech-recognition capabilities. 
+
+Eamonn introduced the idea of evaluating MLCommons automatic speech recognition benchmark. Emily expressed interest in undertaking the work if further detail is provided. 
+
+
+---
+
+# Project Management Actions
+
+| Category | Task | Owner |
+|----------|------|--------|
+| Governance | Recover missing notes/minutes from previous meeting recording and update rolling minutes | Clare Collyer |
+| GitHub | Publish/merge completed EOSC blog post | Eamonn Bell / relevant reviewers |
+| GitHub | Review backlog and tag additional under-specified issues | Team |
+| Galaxy | Investigate whether metadata can be extracted effectively from IIIF imports | Emily Wilkinson |
+| Galaxy | Explore dedicated Galaxy IIIF import tool approach | Eamonn Bell and stakeholders |
+| Community Engagement | Gather contact details for Wave 2 software authors | Eamonn Bell |
+| Community Engagement | Complete mail merge and outreach to Wave 2 candidates | Eamonn Bell |
+| Planning | Determine whether a Software Directory epic should be created | Eamonn Bell and team |
+| Website | Review wording of PR #76 and decide whether to merge | Eamonn Bell |
+| Speech Recognition | Hold preliminary discussions with GLAM technical staff before October | Eamonn Bell |
+| AI / ASR | Further define MLCommons ASR benchmark issue | Eamonn Bell |
+
+
+---
+
 # 1 June 2026  
 
-Present: Eamonn Bell (online), Emily Wilkinson (online), Samantha Finnigan (online).
+Present: Eamonn Bell (Teams), Emily Wilkinson (Teams), Samantha Finnigan (Teams).
 
 ## Executive Summary
 
