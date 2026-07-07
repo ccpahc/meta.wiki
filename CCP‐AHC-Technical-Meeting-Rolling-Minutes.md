@@ -1,3 +1,174 @@
+
+# 1 June 2026  
+
+Present: Eamonn Bell (online), Emily Wilkinson (online), Samantha Finnigan (online).
+
+## Executive Summary
+
+The meeting focused on three main areas:
+
+1. **CodeMeta and software metadata adoption**
+   - The team reviewed feedback from repository maintainers regarding CodeMeta adoption, particularly concerns about duplication of metadata across files.
+   - Consensus emerged that partial CodeMeta adoption is preferable to no adoption, with the primary objective being improved discoverability and awareness of metadata standards.
+   - A strategic question was raised regarding possible automatic generation of CodeMeta records from existing repository metadata.
+2. **Generative AI policy development**
+   - The team discussed the need for a CCP-AHC position on generative AI use and disclosure.
+   - Agreement was reached that a draft policy should be prepared for discussion at the September CCP-AHC Town hall.
+   - The intended focus is on disclosure and responsible use within software development and project outputs rather than broader debates about AI use in research generally. 
+
+3. **Infrastructure, training and workforce development**
+   - Updates were provided on Galaxy, DARIAH collaborations, web archive research opportunities, future training activities and UKRI computational infrastructure discussions.
+   - The group explored future staffing models that could support digital humanities computing and software sustainability work.
+   - Several strategic opportunities were identified but remain exploratory. 
+
+## 1. CodeMeta and Repository Metadata Work
+
+### Outstanding Community Queries
+
+Emily Wilkinson reported a small number of difficult questions from repository maintainers regarding CodeMeta adoption, including one complex query already referred to Eamonn Bell for response. 
+
+Eamonn agreed to respond directly and provide technical justification where required. 
+
+Discussion focused on feedback received through a merge request.
+
+Maintainers expressed concerns that:
+
+- Information should not be duplicated across multiple metadata files.
+- Duplicated metadata can become difficult to maintain.
+- Existing metadata may already exist in files such as `pyproject.toml`.
+- Additional CodeMeta files could become out of sync over time. 
+
+### CCP-AHC Position on CodeMeta
+
+- An incomplete CodeMeta file is preferable to no CodeMeta file.
+- One project objective is increasing awareness and adoption of the CodeMeta standard.
+- CodeMeta serves as a consistent entry point for software registries and catalogues.
+- Discoverability and software preservation are more important project drivers than citation support. 
+
+### Strategic Question: Metadata Harvesting
+
+An unresolved discussion explored whether CCP-AHC should automatically generate CodeMeta records from existing repository metadata.
+
+It is unclear whether this should become a formal development task or GitHub issue. 
+
+---
+
+## 2. EOSC EU Node Blog Post Review
+
+The team discussed the EOSC-related blog post. 
+
+Suggested improvements included: clearer funding acknowledgements. Better explanation of why scientific software examples are relevant to the CCP-AHC community. Consideration of AI-use disclosure within the article. 
+
+---
+
+## 3. Generative AI Policy Discussion
+
+The discussion arose from observations made by Emily regarding disclosure of AI-assisted work and the absence of a project-wide position on generative AI. 
+
+Plan is to develop a draft CCP-AHC AI policy, present that draft at the September town hall.
+
+This should be building on existing responsible AI guidance rather than developing a policy entirely from scratch. 
+
+### Expected Scope
+
+Suggested areas of focus:
+
+- Declaration of AI use.
+- AI-assisted software development.
+- Responsible use of AI within project outputs.
+- AI-related software and infrastructure supported by the project. 
+
+Suggested areas outside the immediate scope:
+
+- General researcher use of generative AI.
+- Broader scholarly publishing guidance.
+- Institution-wide AI policy questions. 
+
+## 4. Galaxy, DARIAH and Web Archive Activities
+
+### DARIAH and Galaxy Update
+
+Eamonn reported meetings in Rome with Galaxy for Arts-and-Humanities collaborators.
+
+Planned activities include:
+
+- A future hackathon in France.
+- Additional training materials.
+- Evaluation of tutorial-authoring tools.
+- Future blog posts covering Galaxy workflows and training. 
+
+Web archives are being discussed as a potentially important large-scale humanities computing use case.
+
+Topics discussed included:
+
+- Common Crawl datasets.
+- slor-wayback.
+- Large-scale web archive analysis.
+- Potential Galaxy-based workflows.
+- Emerging opportunities for humanities researchers to work with infrastructure-scale datasets. 
+
+---
+
+## 5. Galaxy Training Opportunity (Vienna)
+
+Eamonn reported a possible workshop opportunity involving Galaxy training. Funding may be available. The workshop may provide opportunities for workflow demonstrations and training contributions, including from RSEs.
+
+---
+
+## 6. UKRI Infrastructure and HPC Discussion
+
+### National Computing Infrastructure
+
+Eamonn discussed an upcoming UKRI meeting concerning future national computing infrastructure provision.
+
+He suggested CCP-AHC should position itself as:
+
+- A central point of expertise for Arts and Humanities HPC usage.
+- A source of practical experience in software deployment and workflow development.
+- A community with emerging expertise around Galaxy and computational access. 
+
+### Workforce and Capacity Discussion
+
+Samantha highlighted:
+
+- A need for increased management capacity as technical teams grow.
+- The importance of progression pathways for senior technical staff.
+- Potential future Principal RSE roles.
+- A continuing desire for a dedicated Digital Humanities RSE position.
+- Potential collaboration with library and research data management services around data stewardship. 
+- Additional technical staff would provide immediate benefit.
+- Apprenticeship or junior-level roles could support workforce development.
+- Entry-level positions should include progression opportunities into RSE careers. 
+
+---
+
+## 7. Oxford Opportunity Discussion
+
+The team discussed an external opportunity that an RSE intends to pursue.
+
+Concern that aspects of the opportunity appeared structured in a way that could disadvantage existing employers. Potentially created concerns around talent acquisition and IP ownership. Were not communicated particularly clearly.
+
+Eamonn broadly agreed that feedback should be provided to the organisers. However, welcomed growing involvement in relevant communities and professional development opportunities. 
+
+---
+
+## Project Management Actions
+
+| Category | Task | Owner |
+|-----------|--------|--------|
+| Community Support | Respond to outstanding CodeMeta query that Emily escalated | Eamonn Bell |
+| Repository Metadata | Decide whether CCP-AHC should support automatically generated CodeMeta records from existing metadata sources | Eamonn Bell / Technical Team |
+| Blog Post | Add GitHub PR comments covering funding acknowledgements and Arts & Humanities relevance | Eamonn Bell |
+| Blog Post | Revise EOSC blog post in response to review comments | Samantha Finnigan |
+| Governance | Draft CCP-AHC generative AI policy proposal for discussion at Town Hall 2026 | Eamonn Bell |
+| Governance | Gather ARC views regarding AI use, disclosure and alignment with local practice | Emily Wilkinson / ARC Team |
+| Galaxy | Continue development of Galaxy training materials and tutorials | Eamonn Bell and collaborators |
+| Workforce Planning | Capture staffing recommendations for future capability development discussions | Eamonn Bell |
+| Stakeholder Engagement | Provide feedback regarding concerns raised about the Oxford opportunity | Eamonn Bell |
+| Strategic Exploration | Investigate web archive and Common Crawl use cases for Galaxy and CCP-AHC activities | Eamonn Bell |
+
+---
+
 # 5 May 2026  
 
 Meeting took place hybrid (Microsoft Teams)  
