@@ -1,3 +1,204 @@
+#  28 July 2026  
+
+**Attendees:** Eamonn Bell (Teams), Emily Wilkinson (Teams) 
+
+## Executive Summary
+
+The meeting focused on three main areas:
+
+1. **Preparation for the September CCP-AHC Town Hall (16-17 September)**, including agreement on a "bite-sized" technical training format rather than a single long FAIR software session. Multiple short presentations from CCP-AHC team members and external experts were favoured.
+
+2. **Progress on MLCommons speech recognition benchmarking on Bead**, primarily undertaken by Emily. CPU execution has been demonstrated, but GPU execution remains blocked by library and environment issues. The discussion expanded into data management, benchmark architecture, performance comparisons, and possible future dissemination of results. 
+
+3. **Strategic technical exploration work**, including Galaxy and LLM integration on EOSC EU Node, Terraform-based deployment automation, and future engagement with EasyBuild/EasyConfigs as a software packaging and distribution mechanism for HPC environments. These discussions generated several candidate work packages, although many remain exploratory rather than formally approved tasks. 
+
+## Detailed Discussion Breakdown
+
+## 1. September Town Hall Planning
+
+### Proposed training format
+
+Discussion on the planned Town Hall and the commitment to provide an optional training session on FAIR research software practices. 
+
+Two possible approaches were discussed:
+
+- A single extended training session on FAIR software. 
+- A collection of shorter "bite-sized" training sessions covering multiple topics. 
+
+
+Ideas proposed included:
+
+- CodeMeta and software metadata. 
+- Docker-to-Apptainer conversion. 
+- Python package distribution. 
+- Distribution of Python software as standalone executables. 
+- GitHub Actions workflows. 
+- CI/CD practices. 
+- Automated testing. 
+
+### Outcome
+
+Consensus emerged around:
+
+- A portfolio approach with approximately five presenters. 
+- Sessions of roughly 20 minutes each. 
+- Inclusion of external contributors, including STFC staff and potentially European project representatives. 
+- Informal dinner/networking opportunity before the Town Hall
+
+---
+
+## 2. MLCommons Speech Recognition Benchmark Work
+
+### Current status
+
+Emily reported that most recent CCP-AHC effort has focused on deploying the MLCommons speech recognition benchmark on Bede. 
+
+Progress:
+
+- CPU execution has been achieved.
+- GPU execution remains unresolved.
+- Current blockers appear to involve libraries and environment configuration. 
+
+To discusg with Bede infrastructure staff whether common benchmark datasets could be provided centrally as maintained reference datasets, rather than being duplicated by users. 
+
+Other considerations
+
+- Whether benchmark runs should use container-built binaries. 
+- Whether benchmark runs could instead use HPC-optimised module-provided binaries. 
+- Potential performance comparisons between those approaches. 
+
+### MLCommons leaderboard discussion
+
+Emily identified what appeared to be a results submission process within MLCommons. 
+
+Discussion explored:
+
+- Whether partial benchmark submissions are allowed. 
+- Whether Bede could contribute results. 
+- How many UK sites currently participate. 
+
+### Outcome
+
+No decision was made to submit benchmark results.
+
+Instead:
+
+- Publication/documentation of deployment experiences was viewed as a valuable output. 
+- Submission to MLCommons remains exploratory and unresolved. 
+
+---
+
+## 3. Galaxy and EOSC Work
+
+### Existing situation
+
+Discussion acknowledged that the team has limited practical Galaxy administration experience despite having accounts and familiarity with the platform. 
+
+### Proposed technical direction
+
+Propose investigating:
+
+- Galaxy deployment on EOSC EU Node. 
+- Integration of Galaxy with LLM services. 
+- Use of Ollama as an OpenAI-compatible endpoint. 
+- Composition of existing EOSC services into a coherent demonstrator. 
+
+### Intended outcome
+
+The proposed proof of concept would demonstrate:
+
+- Deployment of Galaxy. 
+- Provision of an EOSC-hosted LLM endpoint. 
+- Communication between Galaxy and the LLM service. 
+- AI-enabled workflows within EOSC infrastructure. 
+
+Emily suggested a potentially simpler topology:
+
+- Using existing Galaxy infrastructure. 
+- Connecting it to a separately hosted EOSC-based LLM endpoint. 
+- Avoiding maintenance of a dedicated Galaxy deployment. 
+
+Question: how current proof-of-concept activities are being translated into visible impact and community benefit. 
+
+- Current activity is largely capacity building. 
+- Longer-term goals include costing, operationalising and potentially funding successful demonstrators as services. 
+
+---
+
+## 4. Terraform Exploration
+
+
+Following experience deploying Jupyter environments on EOSC, EOSC support staff reportedly recommended Terraform. 
+
+- Repeatable deployment. 
+- Faster provisioning. 
+- Reduced manual configuration. 
+- Better utilisation of EOSC credits. 
+- Potential for fully automated infrastructure deployment workflows. 
+
+### Outcome
+
+Strong interest was expressed, but no formal task ownership was established. 
+
+---
+
+## 5. Software Packaging and EESSI
+
+
+EESSI as a software packaging and distribution mechanism for HPC environments.  
+
+- Widely adopted by EuroHPC infrastructure. 
+- Potential route to broad dissemination of CCP-AHC-related software. 
+- Could simplify deployment across diverse HPC architectures. 
+
+Packaging Whisper as an EasyBuild package after current container-related work matures. 
+
+No immediate implementation task was agreed. 
+
+---
+
+# Project Management Actions
+
+| Category | Task | Owner |
+|----------|------|--------|
+| Town Hall Planning | Produce shortlist of bite-sized training topics and draft programme for September Town Hall | Eamonn |
+| Town Hall Planning | Define final session structure (approximately 20-minute talks) and identify presenters | Eamonn |
+| Town Hall Planning | Explore inviting STFC contributors and external European technical experts | Eamonn |
+| Town Hall Planning | Prepare presentation material on containerisation, GitHub Actions, Python packaging or related FAIR software topics (topic not yet finalised) | Emily Wilkinson *(tentative)* |
+| Community Engagement | Investigate informal dinner/networking arrangements around Town Hall | Eamonn |
+| Benchmarking | Continue MLCommons speech-recognition benchmark deployment on Bead, focusing on GPU execution | Emily |
+| Benchmarking | Investigate GPU library/configuration issues blocking execution | Emily |
+| Infrastructure | Discuss reference dataset provision model with Bead infrastructure team | Eamonn |
+| Dissemination | Document and publish experiences deploying MLCommons benchmarks on Bead | To be assigned |
+| EOSC/Galaxy | Explore Galaxy + LLM proof-of-concept architecture on EOSC EU Node | **Unassigned**  |
+| EOSC/Galaxy | Evaluate Galaxy integration with externally hosted LLM endpoint | **Unassigned** |
+| EOSC/AI | Deploy and evaluate Ollama endpoint on EOSC EU Node | **Unassigned** |
+| Infrastructure Automation | Investigate Terraform-based EOSC deployment workflows | Emily/Samantha |
+| Software Packaging | Engage potential EESSI expert from University of Ghent for future talk or collaboration | Eamonn Bell |
+
+---
+
+# Recommended GitHub Issues
+
+## High Priority
+
+1. MLCommons speech-recognition benchmark: resolve GPU execution on Bead.
+2. September Town Hall: finalise technical training programme and presenters.
+3. Prepare FAIR software bite-sized training content.
+
+## Medium Priority
+
+4. Investigate Bead reference dataset/service model for large benchmark datasets.
+5. Document MLCommons deployment workflow, including Docker-to-Apptainer conversion.
+6. Terraform evaluation for EOSC deployment automation.
+
+## Low Priority / Discovery
+
+7. Galaxy + Ollama proof-of-concept on EOSC EU Node.
+8. EOSC-hosted OpenAI-compatible endpoint experimentation.
+9. EasyBuild assessment for CCP-AHC software dissemination.
+10. MLCommons leaderboard submission feasibility assessment.
+
 
 #  30 June 2026  
 
