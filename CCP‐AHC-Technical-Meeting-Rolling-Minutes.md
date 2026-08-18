@@ -8,7 +8,7 @@ The meeting focused on three main areas:
 
 1. **Preparation for the September CCP-AHC Town Hall (16-17 September)**, including agreement on a "bite-sized" technical training format rather than a single long FAIR software session. Multiple short presentations from CCP-AHC team members and external experts were favoured.
 
-2. **Progress on MLCommons speech recognition benchmarking on Bead**, primarily undertaken by Emily. CPU execution has been demonstrated, but GPU execution remains blocked by library and environment issues. The discussion expanded into data management, benchmark architecture, performance comparisons, and possible future dissemination of results. 
+2. **Progress on MLCommons speech recognition benchmarking on Bede**, primarily undertaken by Emily. CPU execution has been demonstrated, but GPU execution remains blocked by library and environment issues. The discussion expanded into data management, benchmark architecture, performance comparisons, and possible future dissemination of results. 
 
 3. **Strategic technical exploration work**, including Galaxy and LLM integration on EOSC EU Node, Terraform-based deployment automation, and future engagement with EasyBuild/EasyConfigs as a software packaging and distribution mechanism for HPC environments. These discussions generated several candidate work packages, although many remain exploratory rather than formally approved tasks. 
 
@@ -166,10 +166,10 @@ No immediate implementation task was agreed.
 | Town Hall Planning | Explore inviting STFC contributors and external European technical experts | Eamonn |
 | Town Hall Planning | Prepare presentation material on containerisation, GitHub Actions, Python packaging or related FAIR software topics (topic not yet finalised) | Emily Wilkinson *(tentative)* |
 | Community Engagement | Investigate informal dinner/networking arrangements around Town Hall | Eamonn |
-| Benchmarking | Continue MLCommons speech-recognition benchmark deployment on Bead, focusing on GPU execution | Emily |
+| Benchmarking | Continue MLCommons speech-recognition benchmark deployment on Bede, focusing on GPU execution | Emily |
 | Benchmarking | Investigate GPU library/configuration issues blocking execution | Emily |
-| Infrastructure | Discuss reference dataset provision model with Bead infrastructure team | Eamonn |
-| Dissemination | Document and publish experiences deploying MLCommons benchmarks on Bead | To be assigned |
+| Infrastructure | Discuss reference dataset provision model with Bede infra team | Eamonn |
+| Dissemination | Document and publish experiences deploying MLCommons benchmarks on Bede | To be assigned |
 | EOSC/Galaxy | Explore Galaxy + LLM proof-of-concept architecture on EOSC EU Node | **Unassigned**  |
 | EOSC/Galaxy | Evaluate Galaxy integration with externally hosted LLM endpoint | **Unassigned** |
 | EOSC/AI | Deploy and evaluate Ollama endpoint on EOSC EU Node | **Unassigned** |
@@ -182,13 +182,13 @@ No immediate implementation task was agreed.
 
 ## High Priority
 
-1. MLCommons speech-recognition benchmark: resolve GPU execution on Bead.
+1. MLCommons speech-recognition benchmark: resolve GPU execution on Bede.
 2. September Town Hall: finalise technical training programme and presenters.
 3. Prepare FAIR software bite-sized training content.
 
 ## Medium Priority
 
-4. Investigate Bead reference dataset/service model for large benchmark datasets.
+4. Investigate Bede reference dataset/service model for large benchmark datasets.
 5. Document MLCommons deployment workflow, including Docker-to-Apptainer conversion.
 6. Terraform evaluation for EOSC deployment automation.
 
